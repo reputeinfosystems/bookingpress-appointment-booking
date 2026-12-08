@@ -224,6 +224,9 @@ function isHiddenElementorPopupTemplate(root) {
 for (const [id, initialState] of Object.entries(instances)) {
   try {
     const root = instanceRoot(id);
+    if (!root) {
+      continue;
+    }
     if (isHiddenElementorPopupTemplate(root)) {
       // Mount only after Elementor creates/reveals the live modal. Mounting
       // this hidden source node would attach listeners to markup that is not

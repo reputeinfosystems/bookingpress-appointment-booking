@@ -135,13 +135,13 @@ class SubmissionService implements SubmissionServiceInterface {
 		$amounts = null;
 
 		// A zero-payable booking does not need a gateway. Compute the amount only
-		// when payment is the sole failed gate, then re-run readiness with that
-		// server-authoritative value. This keeps malformed submissions out of the
-		// pricing pipeline and never trusts the client's price hint for the bypass.
+		// when payment is the sole failed gate, then re-check only the payment gate
+		// (re-running check_action() would re-verify single-use captchas like Turnstile).
 		if ( array( ValidationService::GATE_PAYMENT ) === array_values( $result['failed_gates'] ) ) {
 			$amounts                 = $this->compute_order_amounts( $line_items );
 			$state['payable_amount'] = $amounts['payable'];
-			$result                  = $this->validation->check_action( ValidationService::ACTION_SUBMIT, $state );
+			$payment_ok              = $this->validation->check_gate( ValidationService::GATE_PAYMENT, $state );
+			$result                  = array( 'passed' => $payment_ok, 'failed_gates' => $payment_ok ? array() : array( ValidationService::GATE_PAYMENT ) );
 		}
 		if ( empty( $result['passed'] ) ) {
 			do_action( 'bookingpress_other_debug_log_entry', 'appointment_debug_logs', 'Booking readiness gate failed', 'bookingpress_bookingform', array( 'failed_gates' => $result['failed_gates'] ), $bookingpress_other_debug_log_id );

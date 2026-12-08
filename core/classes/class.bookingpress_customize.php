@@ -668,6 +668,27 @@ if (! class_exists('bookingpress_customize') ) {
             $bookingpress_field_settings_data = ! empty($_POST['field_settings']) ? array_map(array( $BookingPress, 'appointment_sanatize_field' ), $_POST['field_settings']) : array(); // phpcs:ignore WordPress.Security.NonceVerification
             
             if (! empty($bookingpress_field_settings_data) ) {
+                // Fix : Collect all inner field IDs inside containers (Repeater / Columns) so duplicate top-level entries cannot overwrite child fields
+                $bpa_inner_child_ids = array();
+                foreach ( $bookingpress_field_settings_data as $bpa_f ) {
+                    if ( ! empty( $bpa_f['field_options']['inner_fields'] ) && is_array( $bpa_f['field_options']['inner_fields'] ) ) {
+                        foreach ( $bpa_f['field_options']['inner_fields'] as $bpa_inf ) {
+                            // Fix : Only treat valid non-blank inner fields (with field_type or field_name) as container children
+                            if ( is_array( $bpa_inf ) && ! empty( $bpa_inf['id'] ) && ( ! empty( $bpa_inf['field_type'] ) || ! empty( $bpa_inf['field_name'] ) ) && ( empty( $bpa_inf['is_blank'] ) || 'false' === $bpa_inf['is_blank'] ) ) {
+                                $bpa_inner_child_ids[] = intval( str_replace( 'inner_field_', '', $bpa_inf['id'] ) );
+                            }
+                            if ( ! empty( $bpa_inf['field_options']['inner_fields'] ) && is_array( $bpa_inf['field_options']['inner_fields'] ) ) {
+                                foreach ( $bpa_inf['field_options']['inner_fields'] as $bpa_sub ) {
+                                    if ( is_array( $bpa_sub ) && ! empty( $bpa_sub['id'] ) && ( ! empty( $bpa_sub['field_type'] ) || ! empty( $bpa_sub['field_name'] ) ) && ( empty( $bpa_sub['is_blank'] ) || 'false' === $bpa_sub['is_blank'] ) ) {
+                                        $bpa_inner_child_ids[] = intval( str_replace( 'inner_field_', '', $bpa_sub['id'] ) );
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+                $bpa_inner_child_ids = array_values( array_unique( array_filter( $bpa_inner_child_ids ) ) );
+
                 foreach ( $bookingpress_field_settings_data as $bookingpress_field_setting_key => $bookingpress_field_setting_val ) {
                     $bookingpress_field_name = $bookingpress_field_setting_val['field_name'];
                     $bookingpress_field_is_required = isset($bookingpress_field_setting_val['is_required']) ? (( $bookingpress_field_setting_val['is_required'] == 'false' ) ? 0 : 1) : 1;
@@ -683,6 +704,12 @@ if (! class_exists('bookingpress_customize') ) {
                     );
 
                     $bpa_existing_field_id = isset( $bookingpress_field_setting_val['id'] ) ? intval( $bookingpress_field_setting_val['id'] ) : 0;
+
+                    // Fix : Skip saving a top-level duplicate if this field ID is already an inner child of a Repeater/Column container
+                    if ( $bpa_existing_field_id > 0 && in_array( $bpa_existing_field_id, $bpa_inner_child_ids, true ) ) {
+
+                        continue;
+                    }
 
                     $bookingpress_db_fields = apply_filters('bookingpress_modify_form_field_data_before_save', $bookingpress_db_fields, $bookingpress_field_setting_val);
 

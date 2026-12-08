@@ -183,16 +183,6 @@ export const customizePageMethods = {
             post_data.deletedFields = vm.bpa_deleted_fields;
         }
 
-        console.log('%c[BPA Custom Fields Save] "Save Changes" clicked (bpa_save_field_settings_data)', 'background: #005f73; color: #fff; font-size: 12px; font-weight: bold;');
-        console.log('[BPA Custom Fields Save] Current vm.field_settings_fields in Vue state:', JSON.parse(JSON.stringify(vm.field_settings_fields || [])));
-        console.log('[BPA Custom Fields Save] Exact post_data payload being sent to /customize/field-settings/save:', JSON.parse(JSON.stringify(post_data)));
-        console.log('[BPA Custom Fields Save] Summary of fields being sent to server:', (post_data.field_settings || []).map(f => ({
-            id: f.id,
-            label: f.label,
-            field_name: f.field_name,
-            field_position: f.field_position
-        })));
-
         return bookingpressRestRequest('/customize/field-settings/save', post_data)
             .then(response => {
 

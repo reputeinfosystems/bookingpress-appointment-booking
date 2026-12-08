@@ -1,10 +1,10 @@
 #@ bookingpress-appointment-booking
 msgid ""
 msgstr ""
-"Project-Id-Version: BookingPress Appointment Booking v1.7.1\n"
+"Project-Id-Version: BookingPress Appointment Booking v1.7.2\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: \n"
-"PO-Revision-Date: 2026-11-20 05:57:16+0000\n"
+"PO-Revision-Date: 2026-12-08 04:22:51+0000\n"
 "Last-Translator: admin <testrepute@gmail.com>\n"
 "Language-Team: \n"
 "MIME-Version: 1.0\n"
@@ -29,17 +29,17 @@ msgstr ""
 msgid "Pending"
 msgstr "In asteptarea"
 
-#: core/classes/class.bookingpress.php:8539
+#: core/classes/class.bookingpress.php:8566
 #: core/classes/class.bookingpress_customize.php:204
-#: core/classes/class.bookingpress_customize.php:1416
+#: core/classes/class.bookingpress_customize.php:1443
 #: core/classes/frontend/class.bookingpress_appointment_bookings.php:5555
 #: core/views/appointment/manage_appointment.php:260
 #: core/views/dashboard/manage_dashboard.php:237
 #: core/views/notifications/manage_notifications.php:157
 #: core/views/payment/manage_payment.php:205
 #: core/views/payment/manage_payment.php:607
-#: src/admin/Customer.php:330
-#: src/frontend/BookingForm.php:504
+#: src/admin/Customer.php:334
+#: src/frontend/BookingForm.php:513
 #: src/views/Appointments.php:334
 #: src/views/Dashboard.php:255
 #: src/views/Notifications.php:173
@@ -84,13 +84,13 @@ msgstr "Rezervați întâlniri, creați rezervări și plătiți online cu Booki
 msgid "Upgrade To Premium"
 msgstr "Upgrade la Premium"
 
-#: core/classes/class.bookingpress-core.php:32
-#: core/classes/class.bookingpress-core.php:39
+#: core/classes/class.bookingpress-core.php:34
+#: core/classes/class.bookingpress-core.php:41
 #@ bookingpress-appointment-booking
 msgid "Sorry! You do not have enough permission to perform this action"
 msgstr "Îmi pare rău! Nu aveți suficientă permisiune pentru a efectua această acțiune"
 
-#: core/classes/class.bookingpress-core.php:49
+#: core/classes/class.bookingpress-core.php:51
 #: core/classes/class.bookingpress.php:189
 #: core/classes/class.bookingpress.php:521
 #: core/classes/class.bookingpress.php:556
@@ -114,7 +114,7 @@ msgstr "Îmi pare rău! Nu aveți suficientă permisiune pentru a efectua aceast
 #: core/classes/frontend/class.bookingpress_appointment_bookings.php:4393
 #: core/classes/frontend/class.bookingpress_appointment_bookings.php:4659
 #: src/api/AppointmentRoutes.php:252
-#: src/api/DashboardRoutes.php:413
+#: src/api/DashboardRoutes.php:427
 #: src/api/HelpDrawerRoutes.php:37
 #@ bookingpress-appointment-booking
 msgid "Sorry, Your request can not be processed due to security reason."
@@ -132,12 +132,12 @@ msgstr "Ne pare rău, cererea dvs. nu poate fi procesată din motive de securita
 #: core/classes/class.bookingpress.php:1044
 #: core/classes/class.bookingpress.php:4059
 #: core/classes/class.bookingpress.php:5741
-#: core/classes/class.bookingpress.php:9385
-#: core/classes/class.bookingpress.php:9399
-#: core/classes/class.bookingpress.php:9454
-#: core/classes/class.bookingpress.php:9464
-#: core/classes/class.bookingpress.php:9497
-#: core/classes/class.bookingpress.php:9507
+#: core/classes/class.bookingpress.php:9412
+#: core/classes/class.bookingpress.php:9426
+#: core/classes/class.bookingpress.php:9481
+#: core/classes/class.bookingpress.php:9491
+#: core/classes/class.bookingpress.php:9524
+#: core/classes/class.bookingpress.php:9534
 #: core/classes/class.bookingpress_addons.php:109
 #: core/classes/class.bookingpress_addons.php:117
 #: core/classes/class.bookingpress_appointment.php:66
@@ -236,18 +236,18 @@ msgstr "Ne pare rău, cererea dvs. nu poate fi procesată din motive de securita
 #: core/classes/class.bookingpress_customize.php:564
 #: core/classes/class.bookingpress_customize.php:653
 #: core/classes/class.bookingpress_customize.php:661
-#: core/classes/class.bookingpress_customize.php:750
-#: core/classes/class.bookingpress_customize.php:758
-#: core/classes/class.bookingpress_customize.php:932
-#: core/classes/class.bookingpress_customize.php:962
-#: core/classes/class.bookingpress_customize.php:993
-#: core/classes/class.bookingpress_customize.php:1044
-#: core/classes/class.bookingpress_customize.php:1056
-#: core/classes/class.bookingpress_customize.php:1067
-#: core/classes/class.bookingpress_customize.php:1108
-#: core/classes/class.bookingpress_customize.php:1138
-#: core/classes/class.bookingpress_customize.php:1172
-#: core/classes/class.bookingpress_customize.php:1210
+#: core/classes/class.bookingpress_customize.php:777
+#: core/classes/class.bookingpress_customize.php:785
+#: core/classes/class.bookingpress_customize.php:959
+#: core/classes/class.bookingpress_customize.php:989
+#: core/classes/class.bookingpress_customize.php:1020
+#: core/classes/class.bookingpress_customize.php:1071
+#: core/classes/class.bookingpress_customize.php:1083
+#: core/classes/class.bookingpress_customize.php:1094
+#: core/classes/class.bookingpress_customize.php:1135
+#: core/classes/class.bookingpress_customize.php:1165
+#: core/classes/class.bookingpress_customize.php:1199
+#: core/classes/class.bookingpress_customize.php:1237
 #: core/classes/class.bookingpress_dashboard.php:153
 #: core/classes/class.bookingpress_dashboard.php:311
 #: core/classes/class.bookingpress_dashboard.php:434
@@ -365,54 +365,54 @@ msgstr "Ne pare rău, cererea dvs. nu poate fi procesată din motive de securita
 #: core/classes/class.bookingpress_services.php:1835
 #: core/classes/class.bookingpress_services.php:1843
 #: core/classes/class.bookingpress_services.php:1919
-#: core/classes/class.bookingpress_settings.php:137
-#: core/classes/class.bookingpress_settings.php:1084
-#: core/classes/class.bookingpress_settings.php:1094
-#: core/classes/class.bookingpress_settings.php:1125
-#: core/classes/class.bookingpress_settings.php:1136
-#: core/classes/class.bookingpress_settings.php:1205
-#: core/classes/class.bookingpress_settings.php:1215
-#: core/classes/class.bookingpress_settings.php:1369
-#: core/classes/class.bookingpress_settings.php:1379
-#: core/classes/class.bookingpress_settings.php:1438
-#: core/classes/class.bookingpress_settings.php:1448
-#: core/classes/class.bookingpress_settings.php:1484
-#: core/classes/class.bookingpress_settings.php:1494
-#: core/classes/class.bookingpress_settings.php:1545
-#: core/classes/class.bookingpress_settings.php:1704
-#: core/classes/class.bookingpress_settings.php:2099
-#: core/classes/class.bookingpress_settings.php:2252
-#: core/classes/class.bookingpress_settings.php:2264
-#: core/classes/class.bookingpress_settings.php:2274
-#: core/classes/class.bookingpress_settings.php:2291
-#: core/classes/class.bookingpress_settings.php:2362
-#: core/classes/class.bookingpress_settings.php:2403
-#: core/classes/class.bookingpress_settings.php:2411
-#: core/classes/class.bookingpress_settings.php:2423
-#: core/classes/class.bookingpress_settings.php:2433
-#: core/classes/class.bookingpress_settings.php:2442
-#: core/classes/class.bookingpress_settings.php:2480
-#: core/classes/class.bookingpress_settings.php:2567
-#: core/classes/class.bookingpress_settings.php:2608
-#: core/classes/class.bookingpress_settings.php:2649
-#: core/classes/class.bookingpress_settings.php:2690
-#: core/classes/class.bookingpress_settings.php:2717
-#: core/classes/class.bookingpress_settings.php:2745
-#: core/classes/class.bookingpress_settings.php:2858
-#: core/classes/class.bookingpress_settings.php:3148
-#: core/classes/class.bookingpress_settings.php:3159
-#: core/classes/class.bookingpress_settings.php:3225
-#: core/classes/class.bookingpress_settings.php:3236
-#: core/classes/class.bookingpress_settings.php:3337
-#: core/classes/class.bookingpress_settings.php:3345
-#: core/classes/class.bookingpress_settings.php:3464
-#: core/classes/class.bookingpress_settings.php:3476
-#: core/classes/class.bookingpress_settings.php:3634
-#: core/classes/class.bookingpress_settings.php:3642
-#: core/classes/class.bookingpress_settings.php:3699
-#: core/classes/class.bookingpress_settings.php:3737
-#: core/classes/class.bookingpress_settings.php:3772
-#: core/classes/class.bookingpress_settings.php:3780
+#: core/classes/class.bookingpress_settings.php:136
+#: core/classes/class.bookingpress_settings.php:1083
+#: core/classes/class.bookingpress_settings.php:1093
+#: core/classes/class.bookingpress_settings.php:1124
+#: core/classes/class.bookingpress_settings.php:1135
+#: core/classes/class.bookingpress_settings.php:1204
+#: core/classes/class.bookingpress_settings.php:1214
+#: core/classes/class.bookingpress_settings.php:1368
+#: core/classes/class.bookingpress_settings.php:1378
+#: core/classes/class.bookingpress_settings.php:1437
+#: core/classes/class.bookingpress_settings.php:1447
+#: core/classes/class.bookingpress_settings.php:1483
+#: core/classes/class.bookingpress_settings.php:1493
+#: core/classes/class.bookingpress_settings.php:1544
+#: core/classes/class.bookingpress_settings.php:1703
+#: core/classes/class.bookingpress_settings.php:2098
+#: core/classes/class.bookingpress_settings.php:2251
+#: core/classes/class.bookingpress_settings.php:2263
+#: core/classes/class.bookingpress_settings.php:2273
+#: core/classes/class.bookingpress_settings.php:2290
+#: core/classes/class.bookingpress_settings.php:2361
+#: core/classes/class.bookingpress_settings.php:2402
+#: core/classes/class.bookingpress_settings.php:2410
+#: core/classes/class.bookingpress_settings.php:2422
+#: core/classes/class.bookingpress_settings.php:2432
+#: core/classes/class.bookingpress_settings.php:2441
+#: core/classes/class.bookingpress_settings.php:2479
+#: core/classes/class.bookingpress_settings.php:2566
+#: core/classes/class.bookingpress_settings.php:2607
+#: core/classes/class.bookingpress_settings.php:2648
+#: core/classes/class.bookingpress_settings.php:2689
+#: core/classes/class.bookingpress_settings.php:2716
+#: core/classes/class.bookingpress_settings.php:2744
+#: core/classes/class.bookingpress_settings.php:2857
+#: core/classes/class.bookingpress_settings.php:3147
+#: core/classes/class.bookingpress_settings.php:3158
+#: core/classes/class.bookingpress_settings.php:3224
+#: core/classes/class.bookingpress_settings.php:3235
+#: core/classes/class.bookingpress_settings.php:3336
+#: core/classes/class.bookingpress_settings.php:3344
+#: core/classes/class.bookingpress_settings.php:3463
+#: core/classes/class.bookingpress_settings.php:3475
+#: core/classes/class.bookingpress_settings.php:3633
+#: core/classes/class.bookingpress_settings.php:3641
+#: core/classes/class.bookingpress_settings.php:3698
+#: core/classes/class.bookingpress_settings.php:3736
+#: core/classes/class.bookingpress_settings.php:3771
+#: core/classes/class.bookingpress_settings.php:3779
 #: core/classes/frontend/class.bookingpress_appointment_bookings.php:309
 #: core/classes/frontend/class.bookingpress_appointment_bookings.php:321
 #: core/classes/frontend/class.bookingpress_appointment_bookings.php:333
@@ -472,12 +472,12 @@ msgstr "Ne pare rău, cererea dvs. nu poate fi procesată din motive de securita
 #: src/api/AppointmentRoutes.php:205
 #: src/api/CustomerPageRoutes.php:109
 #: src/api/CustomerPageRoutes.php:129
-#: src/api/CustomerRoutes.php:233
+#: src/api/CustomerRoutes.php:234
 #: src/api/CustomizeFormRoutes.php:152
 #: src/api/CustomizeFormRoutes.php:231
 #: src/api/CustomizeFormRoutes.php:294
 #: src/api/CustomizeFormRoutes.php:326
-#: src/api/DashboardRoutes.php:412
+#: src/api/DashboardRoutes.php:426
 #: src/api/NotificationRoutes.php:112
 #: src/api/NotificationRoutes.php:152
 #: src/api/SettingsRoutes.php:336
@@ -496,8 +496,8 @@ msgstr "Eroare"
 #: core/classes/class.bookingpress.php:532
 #: core/classes/class.bookingpress.php:820
 #: core/classes/class.bookingpress.php:990
-#: core/classes/class.bookingpress.php:9476
-#: core/classes/class.bookingpress.php:9563
+#: core/classes/class.bookingpress.php:9503
+#: core/classes/class.bookingpress.php:9590
 #: core/classes/class.bookingpress_addons.php:172
 #: core/classes/class.bookingpress_appointment.php:77
 #: core/classes/class.bookingpress_appointment.php:84
@@ -529,9 +529,9 @@ msgstr "Eroare"
 #: core/classes/class.bookingpress_customize.php:447
 #: core/classes/class.bookingpress_customize.php:539
 #: core/classes/class.bookingpress_customize.php:625
-#: core/classes/class.bookingpress_customize.php:724
-#: core/classes/class.bookingpress_customize.php:815
-#: core/classes/class.bookingpress_customize.php:1029
+#: core/classes/class.bookingpress_customize.php:751
+#: core/classes/class.bookingpress_customize.php:842
+#: core/classes/class.bookingpress_customize.php:1056
 #: core/classes/class.bookingpress_dashboard.php:1395
 #: core/classes/class.bookingpress_growth_tools.php:265
 #: core/classes/class.bookingpress_growth_tools.php:342
@@ -567,17 +567,17 @@ msgstr "Eroare"
 #: core/classes/class.bookingpress_services.php:1715
 #: core/classes/class.bookingpress_services.php:1788
 #: core/classes/class.bookingpress_services.php:1914
-#: core/classes/class.bookingpress_settings.php:149
-#: core/classes/class.bookingpress_settings.php:1108
-#: core/classes/class.bookingpress_settings.php:1187
-#: core/classes/class.bookingpress_settings.php:1316
-#: core/classes/class.bookingpress_settings.php:2889
-#: core/classes/class.bookingpress_settings.php:3194
-#: core/classes/class.bookingpress_settings.php:3306
-#: core/classes/class.bookingpress_settings.php:3433
-#: core/classes/class.bookingpress_settings.php:3608
-#: core/classes/class.bookingpress_settings.php:3672
-#: core/classes/class.bookingpress_settings.php:3800
+#: core/classes/class.bookingpress_settings.php:148
+#: core/classes/class.bookingpress_settings.php:1107
+#: core/classes/class.bookingpress_settings.php:1186
+#: core/classes/class.bookingpress_settings.php:1315
+#: core/classes/class.bookingpress_settings.php:2888
+#: core/classes/class.bookingpress_settings.php:3193
+#: core/classes/class.bookingpress_settings.php:3305
+#: core/classes/class.bookingpress_settings.php:3432
+#: core/classes/class.bookingpress_settings.php:3607
+#: core/classes/class.bookingpress_settings.php:3671
+#: core/classes/class.bookingpress_settings.php:3799
 #: core/classes/frontend/class.bookingpress_appointment_bookings.php:394
 #: core/classes/frontend/class.bookingpress_appointment_bookings.php:655
 #: core/classes/frontend/class.bookingpress_appointment_bookings.php:926
@@ -592,7 +592,7 @@ msgstr "Eroare"
 #: src/api/AppointmentRoutes.php:163
 #: src/api/AppointmentRoutes.php:229
 #: src/api/CustomerPageRoutes.php:123
-#: src/api/CustomerRoutes.php:226
+#: src/api/CustomerRoutes.php:227
 #: src/api/CustomizeFormRoutes.php:209
 #: src/api/GrowthToolsRoutes.php:94
 #: src/api/GrowthToolsRoutes.php:163
@@ -627,7 +627,7 @@ msgstr "Datele au fost salvate cu succes"
 #: core/classes/class.bookingpress_appointment.php:565
 #: core/classes/class.bookingpress_customers.php:1997
 #: core/classes/class.bookingpress_services.php:966
-#: core/classes/class.bookingpress_settings.php:2253
+#: core/classes/class.bookingpress_settings.php:2252
 #@ bookingpress-appointment-booking
 msgid "Multiple files not allowed"
 msgstr "Nu sunt permise fișiere multiple"
@@ -635,7 +635,7 @@ msgstr "Nu sunt permise fișiere multiple"
 #: core/classes/class.bookingpress.php:873
 #: core/classes/class.bookingpress_appointment.php:591
 #: core/classes/class.bookingpress_customers.php:2023
-#: core/classes/class.bookingpress_settings.php:2265
+#: core/classes/class.bookingpress_settings.php:2264
 #@ bookingpress-appointment-booking
 msgid "Please upload jpg/png file only"
 msgstr "Vă rugăm să încărcați numai fișierul jpg/png"
@@ -644,25 +644,25 @@ msgstr "Vă rugăm să încărcați numai fișierul jpg/png"
 #: core/classes/class.bookingpress_appointment.php:602
 #: core/classes/class.bookingpress_customers.php:2034
 #: core/classes/class.bookingpress_services.php:1019
-#: core/classes/class.bookingpress_settings.php:2275
+#: core/classes/class.bookingpress_settings.php:2274
 #@ bookingpress-appointment-booking
 msgid "Please upload maximum 1 MB file only"
 msgstr "Vă rugăm să încărcați numai fișierul de maximum 1 MB"
 
 #: core/classes/class.bookingpress.php:894
-#: core/classes/class.bookingpress.php:9386
-#: core/classes/class.bookingpress.php:9455
-#: core/classes/class.bookingpress.php:9498
+#: core/classes/class.bookingpress.php:9413
+#: core/classes/class.bookingpress.php:9482
+#: core/classes/class.bookingpress.php:9525
 #: core/classes/class.bookingpress_appointment.php:574
 #: core/classes/class.bookingpress_customers.php:2006
 #: core/classes/class.bookingpress_services.php:975
-#: core/classes/class.bookingpress_settings.php:1085
-#: core/classes/class.bookingpress_settings.php:1126
-#: core/classes/class.bookingpress_settings.php:1206
-#: core/classes/class.bookingpress_settings.php:1370
-#: core/classes/class.bookingpress_settings.php:1439
-#: core/classes/class.bookingpress_settings.php:1485
-#: core/classes/class.bookingpress_settings.php:2286
+#: core/classes/class.bookingpress_settings.php:1084
+#: core/classes/class.bookingpress_settings.php:1125
+#: core/classes/class.bookingpress_settings.php:1205
+#: core/classes/class.bookingpress_settings.php:1369
+#: core/classes/class.bookingpress_settings.php:1438
+#: core/classes/class.bookingpress_settings.php:1484
+#: core/classes/class.bookingpress_settings.php:2285
 #: core/classes/frontend/class.bookingpress_appointment_bookings.php:8976
 #: src/api/SettingsRoutes.php:337
 #: src/api/SettingsRoutes.php:526
@@ -708,14 +708,14 @@ msgstr "Ceva n-a mers bine"
 #: core/classes/class.bookingpress_customize.php:367
 #: core/classes/class.bookingpress_customize.php:502
 #: core/classes/class.bookingpress_customize.php:662
-#: core/classes/class.bookingpress_customize.php:759
-#: core/classes/class.bookingpress_customize.php:933
-#: core/classes/class.bookingpress_customize.php:963
-#: core/classes/class.bookingpress_customize.php:994
-#: core/classes/class.bookingpress_customize.php:1109
-#: core/classes/class.bookingpress_customize.php:1139
-#: core/classes/class.bookingpress_customize.php:1173
-#: core/classes/class.bookingpress_customize.php:1211
+#: core/classes/class.bookingpress_customize.php:786
+#: core/classes/class.bookingpress_customize.php:960
+#: core/classes/class.bookingpress_customize.php:990
+#: core/classes/class.bookingpress_customize.php:1021
+#: core/classes/class.bookingpress_customize.php:1136
+#: core/classes/class.bookingpress_customize.php:1166
+#: core/classes/class.bookingpress_customize.php:1200
+#: core/classes/class.bookingpress_customize.php:1238
 #: core/classes/class.bookingpress_dashboard.php:1253
 #: core/classes/class.bookingpress_dashboard.php:1282
 #: core/classes/class.bookingpress_dashboard.php:1313
@@ -767,18 +767,18 @@ msgstr "Ceva n-a mers bine"
 #: core/classes/class.bookingpress_services.php:1702
 #: core/classes/class.bookingpress_services.php:1761
 #: core/classes/class.bookingpress_services.php:1845
-#: core/classes/class.bookingpress_settings.php:1705
-#: core/classes/class.bookingpress_settings.php:2100
-#: core/classes/class.bookingpress_settings.php:2363
-#: core/classes/class.bookingpress_settings.php:2568
-#: core/classes/class.bookingpress_settings.php:2609
-#: core/classes/class.bookingpress_settings.php:2650
-#: core/classes/class.bookingpress_settings.php:2691
-#: core/classes/class.bookingpress_settings.php:2718
-#: core/classes/class.bookingpress_settings.php:2746
-#: core/classes/class.bookingpress_settings.php:2859
-#: core/classes/class.bookingpress_settings.php:3643
-#: core/classes/class.bookingpress_settings.php:3781
+#: core/classes/class.bookingpress_settings.php:1704
+#: core/classes/class.bookingpress_settings.php:2099
+#: core/classes/class.bookingpress_settings.php:2362
+#: core/classes/class.bookingpress_settings.php:2567
+#: core/classes/class.bookingpress_settings.php:2608
+#: core/classes/class.bookingpress_settings.php:2649
+#: core/classes/class.bookingpress_settings.php:2690
+#: core/classes/class.bookingpress_settings.php:2717
+#: core/classes/class.bookingpress_settings.php:2745
+#: core/classes/class.bookingpress_settings.php:2858
+#: core/classes/class.bookingpress_settings.php:3642
+#: core/classes/class.bookingpress_settings.php:3780
 #: core/classes/frontend/class.bookingpress_appointment_bookings.php:461
 #: core/classes/frontend/class.bookingpress_appointment_bookings.php:1015
 #: core/classes/frontend/class.bookingpress_appointment_bookings.php:3217
@@ -805,36 +805,36 @@ msgstr "Textul a fost copiat cu succes."
 
 #: core/classes/class.bookingpress.php:1130
 #: core/classes/class.bookingpress.php:1131
-#: core/classes/class.bookingpress_settings.php:3495
+#: core/classes/class.bookingpress_settings.php:3494
 #@ bookingpress-appointment-booking
 msgid "Off"
 msgstr "Oprit"
 
 #: core/classes/class.bookingpress.php:1151
-#: core/classes/class.bookingpress_settings.php:3035
-#: core/classes/class.bookingpress_settings.php:3527
-#: core/classes/class.bookingpress_settings.php:3591
+#: core/classes/class.bookingpress_settings.php:3034
+#: core/classes/class.bookingpress_settings.php:3526
+#: core/classes/class.bookingpress_settings.php:3590
 #: src/admin/Settings.php:246
 #@ bookingpress-appointment-booking
 msgid "Next Day"
 msgstr "Ziua urmatoare"
 
 #: core/classes/class.bookingpress.php:1171
-#: core/classes/class.bookingpress_customize.php:1608
+#: core/classes/class.bookingpress_customize.php:1635
 #: src/admin/Customize.php:50
 #@ bookingpress-appointment-booking
 msgid "Inherit Fonts"
 msgstr "Moșteniți fonturi"
 
 #: core/classes/class.bookingpress.php:1175
-#: core/classes/class.bookingpress_customize.php:1612
+#: core/classes/class.bookingpress_customize.php:1639
 #: src/admin/Customize.php:54
 #@ bookingpress-appointment-booking
 msgid "Default Fonts"
 msgstr "Fonturi implicite"
 
 #: core/classes/class.bookingpress.php:1179
-#: core/classes/class.bookingpress_customize.php:1616
+#: core/classes/class.bookingpress_customize.php:1643
 #: src/admin/Customize.php:58
 #@ bookingpress-appointment-booking
 msgid "Google Fonts"
@@ -848,7 +848,7 @@ msgid "Service Name"
 msgstr "numele serviciului"
 
 #: core/classes/class.bookingpress.php:1238
-#: core/classes/class.bookingpress.php:8544
+#: core/classes/class.bookingpress.php:8571
 #: core/classes/class.bookingpress_customize.php:185
 #: core/classes/frontend/class.bookingpress_appointment_bookings.php:5530
 #: core/views/payment/manage_payment.php:135
@@ -863,7 +863,7 @@ msgid "Price"
 msgstr "Preț"
 
 #: core/classes/class.bookingpress.php:1239
-#: core/classes/class.bookingpress.php:8543
+#: core/classes/class.bookingpress.php:8570
 #: core/classes/class.bookingpress_customize.php:184
 #: core/classes/frontend/class.bookingpress_appointment_bookings.php:5526
 #: core/views/appointment/manage_appointment.php:262
@@ -1131,7 +1131,7 @@ msgstr "Este foarte recomandat ca pluginul premium BookingPress să fie actualiz
 #: core/views/bookingpress_header.php:47
 #: core/views/calendar/manage_calendar.php:10
 #: src/admin/Calendar.php:95
-#: src/admin/Calendar.php:516
+#: src/admin/Calendar.php:520
 #: src/views/components/Header.php:41
 #: src/views/components/SideMenuDrawer.php:18
 #@ bookingpress-appointment-booking
@@ -1144,7 +1144,7 @@ msgstr "Calendar"
 #: core/classes/class.bookingpress_import_export.php:2793
 #: core/classes/class.bookingpress_import_export.php:3344
 #: core/views/bookingpress_header.php:60
-#: src/admin/Appointments.php:194
+#: src/admin/Appointments.php:197
 #: src/admin/Dashboard.php:76
 #: src/admin/Settings.php:304
 #: src/views/components/Header.php:54
@@ -1184,7 +1184,7 @@ msgstr "Clienți"
 #: core/classes/class.bookingpress.php:4136
 #: core/classes/class.bookingpress.php:4941
 #: core/classes/class.bookingpress_customize.php:136
-#: core/classes/class.bookingpress_customize.php:1391
+#: core/classes/class.bookingpress_customize.php:1418
 #: core/classes/class.bookingpress_import_export.php:2797
 #: core/classes/class.bookingpress_import_export.php:3309
 #: core/views/bookingpress_header.php:99
@@ -1201,7 +1201,7 @@ msgstr "Servicii"
 #: core/classes/class.bookingpress_import_export.php:3340
 #: core/views/bookingpress_header.php:112
 #: core/views/settings/notification_setting_tab.php:5
-#: src/admin/Notifications.php:160
+#: src/admin/Notifications.php:164
 #: src/admin/Settings.php:310
 #: src/views/components/Header.php:113
 #: src/views/components/SideMenuDrawer.php:83
@@ -1215,7 +1215,7 @@ msgstr "Notificări"
 #: core/classes/class.bookingpress_import_export.php:3303
 #: core/views/bookingpress_header.php:126
 #: core/views/customize/manage_form_customize.php:18
-#: src/admin/Customize.php:204
+#: src/admin/Customize.php:208
 #: src/views/Customize_form.php:22
 #: src/views/components/Header.php:127
 #@ bookingpress-appointment-booking
@@ -1228,7 +1228,7 @@ msgstr "Personalizați"
 #: core/classes/class.bookingpress_import_export.php:3302
 #: core/views/bookingpress_header.php:161
 #: src/admin/Settings.php:297
-#: src/admin/Settings.php:443
+#: src/admin/Settings.php:447
 #: src/views/components/Header.php:170
 #: src/views/components/SideMenuDrawer.php:135
 #@ bookingpress-appointment-booking
@@ -1242,7 +1242,7 @@ msgstr "Suplimente"
 
 #: core/classes/class.bookingpress.php:4142
 #: core/classes/class.bookingpress.php:4957
-#: src/admin/GrowthTools.php:80
+#: src/admin/GrowthTools.php:84
 #@ bookingpress-appointment-booking
 msgid "Growth Plugins"
 msgstr "Pluginuri de creștere"
@@ -1253,7 +1253,7 @@ msgstr "Pluginuri de creștere"
 #: core/vc/bookingpress_class_vc_extend.php:73
 #: core/widgets/bookingpress-elementor-widget/bookingpress-elementor-form-widget.php:52
 #: core/widgets/bookingpress_element_add.php:63
-#: src/admin/Dashboard.php:184
+#: src/admin/Dashboard.php:188
 #@ bookingpress-appointment-booking
 msgid "BookingPress"
 msgstr "BookingPress"
@@ -1267,7 +1267,7 @@ msgstr "Bord"
 
 #: core/classes/class.bookingpress.php:4953
 #: core/views/addons/addons_list.php:12
-#: src/admin/AddonsList.php:82
+#: src/admin/AddonsList.php:86
 #: src/views/AddonsList.php:12
 #@ bookingpress-appointment-booking
 msgid "Add-ons"
@@ -1313,37 +1313,37 @@ msgid "This email is already registered, please choose another one."
 msgstr "Acest e-mail este deja înregistrat, vă rugăm să alegeți altul."
 
 #: core/classes/class.bookingpress.php:7658
-#: core/classes/class.bookingpress.php:8507
+#: core/classes/class.bookingpress.php:8534
 #: core/classes/class.bookingpress_customize.php:154
 #: core/classes/frontend/class.bookingpress_appointment_bookings.php:5575
-#: src/frontend/BookingForm.php:493
+#: src/frontend/BookingForm.php:502
 #@ bookingpress-appointment-booking
 msgid "Morning"
 msgstr "Dimineaţă"
 
 #: core/classes/class.bookingpress.php:7662
-#: core/classes/class.bookingpress.php:8508
+#: core/classes/class.bookingpress.php:8535
 #: core/classes/class.bookingpress_customize.php:155
 #: core/classes/frontend/class.bookingpress_appointment_bookings.php:5579
-#: src/frontend/BookingForm.php:494
+#: src/frontend/BookingForm.php:503
 #@ bookingpress-appointment-booking
 msgid "Afternoon"
 msgstr "Dupa amiaza"
 
 #: core/classes/class.bookingpress.php:7666
-#: core/classes/class.bookingpress.php:8509
+#: core/classes/class.bookingpress.php:8536
 #: core/classes/class.bookingpress_customize.php:156
 #: core/classes/frontend/class.bookingpress_appointment_bookings.php:5583
-#: src/frontend/BookingForm.php:495
+#: src/frontend/BookingForm.php:504
 #@ bookingpress-appointment-booking
 msgid "Evening"
 msgstr "Seară"
 
 #: core/classes/class.bookingpress.php:7670
-#: core/classes/class.bookingpress.php:8510
+#: core/classes/class.bookingpress.php:8537
 #: core/classes/class.bookingpress_customize.php:157
 #: core/classes/frontend/class.bookingpress_appointment_bookings.php:5587
-#: src/frontend/BookingForm.php:496
+#: src/frontend/BookingForm.php:505
 #@ bookingpress-appointment-booking
 msgid "Night"
 msgstr "Noapte"
@@ -1361,8 +1361,8 @@ msgid "h"
 msgstr "h"
 
 #: core/classes/class.bookingpress.php:8007
-#: core/classes/class.bookingpress.php:8133
-#: core/classes/class.bookingpress.php:11053
+#: core/classes/class.bookingpress.php:8152
+#: core/classes/class.bookingpress.php:11080
 #: core/classes/class.bookingpress_services.php:1164
 #: src/admin/Calendar.php:70
 #: src/api/ServicesRoutes.php:185
@@ -1370,105 +1370,105 @@ msgstr "h"
 msgid "Uncategorized"
 msgstr "Necategorizat"
 
-#: core/classes/class.bookingpress.php:8292
-#: core/classes/class.bookingpress.php:8321
+#: core/classes/class.bookingpress.php:8319
+#: core/classes/class.bookingpress.php:8348
 #: core/views/upgrade_latest_data.php:1004
 #: core/views/upgrade_latest_data.php:1017
 #@ bookingpress-appointment-booking
 msgid "Book your appointment now"
 msgstr "Rezervă-ți o întâlnire acum"
 
-#: core/classes/class.bookingpress.php:8427
+#: core/classes/class.bookingpress.php:8454
 #: core/classes/class.bookingpress_calendar.php:928
-#: core/classes/class.bookingpress_settings.php:558
+#: core/classes/class.bookingpress_settings.php:557
 #: src/admin/Settings.php:121
 #: src/api/AppointmentRoutes.php:1124
 #@ bookingpress-appointment-booking
 msgid "Appointment has been booked successfully."
 msgstr "Întâlnirea a fost rezervată cu succes."
 
-#: core/classes/class.bookingpress.php:8428
-#: core/classes/class.bookingpress_settings.php:559
+#: core/classes/class.bookingpress.php:8455
+#: core/classes/class.bookingpress_settings.php:558
 #: src/admin/Settings.php:122
 #@ bookingpress-appointment-booking
 msgid "Appointment has been cancelled successfully."
 msgstr "Numirea a fost anulată cu succes."
 
-#: core/classes/class.bookingpress.php:8429
-#: core/classes/class.bookingpress_settings.php:560
+#: core/classes/class.bookingpress.php:8456
+#: core/classes/class.bookingpress_settings.php:559
 #: src/admin/Settings.php:123
 #@ bookingpress-appointment-booking
 msgid "I am sorry! Another appointment is already booked with this time slot. Please select another time slot which suits you the best."
 msgstr "Îmi pare rău! O altă întâlnire este deja rezervată cu acest interval orar. Vă rugăm să selectați un alt interval orar care vi se potrivește cel mai bine."
 
-#: core/classes/class.bookingpress.php:8430
+#: core/classes/class.bookingpress.php:8457
 #@ bookingpress-appointment-booking
 msgid "I am sorry! The selected currency is not supported by selected payment gateway. Please proceed with another available payment method."
 msgstr "Îmi pare rău! Moneda selectată nu este acceptată de gateway-ul de plată selectat. Vă rugăm să continuați cu o altă metodă de plată disponibilă."
 
-#: core/classes/class.bookingpress.php:8431
+#: core/classes/class.bookingpress.php:8458
 #@ bookingpress-appointment-booking
 msgid "It seems that you are already registered with us! Please login to continue to book an appointment."
 msgstr "Se pare că ești deja înregistrat la noi! Vă rugăm să vă autentificați pentru a continua să rezervați o întâlnire."
 
-#: core/classes/class.bookingpress.php:8432
-#: core/classes/class.bookingpress_settings.php:563
+#: core/classes/class.bookingpress.php:8459
+#: core/classes/class.bookingpress_settings.php:562
 #: src/admin/Settings.php:126
 #@ bookingpress-appointment-booking
 msgid "Please select a payment method to proceed with the booking."
 msgstr "Vă rugăm să selectați o metodă de plată pentru a continua cu rezervarea."
 
-#: core/classes/class.bookingpress.php:8433
-#: core/classes/class.bookingpress_settings.php:564
+#: core/classes/class.bookingpress.php:8460
+#: core/classes/class.bookingpress_settings.php:563
 #: src/admin/Settings.php:127
 #@ bookingpress-appointment-booking
 msgid "Please select a time slot to proceed with the booking."
 msgstr "Vă rugăm să selectați un interval orar pentru a continua cu rezervarea."
 
-#: core/classes/class.bookingpress.php:8434
-#: core/classes/class.bookingpress_settings.php:565
+#: core/classes/class.bookingpress.php:8461
+#: core/classes/class.bookingpress_settings.php:564
 #: src/admin/Settings.php:128
 #@ bookingpress-appointment-booking
 msgid "Please select appointment date to proceed with the booking."
 msgstr "Vă rugăm să selectați data întâlnirii pentru a continua cu rezervarea."
 
-#: core/classes/class.bookingpress.php:8435
+#: core/classes/class.bookingpress.php:8462
 #@ bookingpress-appointment-booking
 msgid "Please select any service to book an appointment."
 msgstr "Vă rugăm să selectați orice serviciu pentru a rezerva o programare."
 
-#: core/classes/class.bookingpress.php:8436
+#: core/classes/class.bookingpress.php:8463
 #@ bookingpress-appointment-booking
 msgid "There is no payment method available."
 msgstr "Nu există nicio metodă de plată disponibilă."
 
-#: core/classes/class.bookingpress.php:8437
-#: core/classes/class.bookingpress_settings.php:568
+#: core/classes/class.bookingpress.php:8464
+#: core/classes/class.bookingpress_settings.php:567
 #: core/views/upgrade_latest_data.php:1110
 #: src/admin/Settings.php:131
 #@ bookingpress-appointment-booking
 msgid "There is no time slots available"
 msgstr "Nu există intervale de timp disponibile"
 
-#: core/classes/class.bookingpress.php:8438
+#: core/classes/class.bookingpress.php:8465
 #: core/views/upgrade_latest_data.php:1111
 #@ bookingpress-appointment-booking
 msgid "Cancel appointment confirmation"
 msgstr "Anulați confirmarea programării"
 
-#: core/classes/class.bookingpress.php:8439
+#: core/classes/class.bookingpress.php:8466
 #: core/views/upgrade_latest_data.php:1112
 #@ bookingpress-appointment-booking
 msgid "There is no appointment to cancel"
 msgstr "Nu există o programare pentru anulare"
 
-#: core/classes/class.bookingpress.php:8499
-#: core/classes/class.bookingpress.php:8538
-#: core/classes/class.bookingpress.php:8581
-#: core/classes/class.bookingpress.php:8591
-#: core/classes/class.bookingpress.php:8914
+#: core/classes/class.bookingpress.php:8526
+#: core/classes/class.bookingpress.php:8565
+#: core/classes/class.bookingpress.php:8608
+#: core/classes/class.bookingpress.php:8618
+#: core/classes/class.bookingpress.php:8941
 #: core/classes/class.bookingpress_customize.php:203
-#: core/classes/class.bookingpress_customize.php:1415
+#: core/classes/class.bookingpress_customize.php:1442
 #: core/classes/frontend/class.bookingpress_appointment_bookings.php:5550
 #: core/views/appointment/manage_appointment.php:45
 #: core/views/appointment/manage_appointment.php:261
@@ -1487,9 +1487,9 @@ msgstr "Nu există o programare pentru anulare"
 #: core/views/upgrade_latest_data.php:1130
 #: core/views/wizard/manage_wizard.php:280
 #: src/Vue3/MyBookings/MyBookings.php:676
-#: src/frontend/BookingForm.php:488
-#: src/frontend/BookingForm.php:505
-#: src/frontend/BookingForm.php:1213
+#: src/frontend/BookingForm.php:497
+#: src/frontend/BookingForm.php:514
+#: src/frontend/BookingForm.php:1222
 #: src/views/Appointments.php:59
 #: src/views/Appointments.php:345
 #: src/views/Appointments.php:654
@@ -1507,25 +1507,25 @@ msgstr "Nu există o programare pentru anulare"
 msgid "Service"
 msgstr "Serviciu"
 
-#: core/classes/class.bookingpress.php:8500
-#: core/classes/class.bookingpress.php:8540
-#: core/classes/class.bookingpress.php:8592
-#: core/classes/class.bookingpress.php:8918
+#: core/classes/class.bookingpress.php:8527
+#: core/classes/class.bookingpress.php:8567
+#: core/classes/class.bookingpress.php:8619
+#: core/classes/class.bookingpress.php:8945
 #: core/classes/class.bookingpress_customize.php:137
 #: core/classes/class.bookingpress_customize.php:205
-#: core/classes/class.bookingpress_customize.php:1392
-#: core/classes/class.bookingpress_customize.php:1417
+#: core/classes/class.bookingpress_customize.php:1419
+#: core/classes/class.bookingpress_customize.php:1444
 #: core/views/upgrade_latest_data.php:1131
-#: src/frontend/BookingForm.php:489
-#: src/frontend/BookingForm.php:506
-#: src/frontend/BookingForm.php:1214
+#: src/frontend/BookingForm.php:498
+#: src/frontend/BookingForm.php:515
+#: src/frontend/BookingForm.php:1223
 #@ bookingpress-appointment-booking
 msgid "Date & Time"
 msgstr "Data și ora"
 
-#: core/classes/class.bookingpress.php:8501
+#: core/classes/class.bookingpress.php:8528
 #: core/classes/class.bookingpress_customize.php:138
-#: core/classes/class.bookingpress_customize.php:1393
+#: core/classes/class.bookingpress_customize.php:1420
 #: core/views/appointment/manage_appointment.php:150
 #: core/views/appointment/manage_appointment.php:365
 #: core/views/appointment/manage_appointment.php:566
@@ -1550,29 +1550,29 @@ msgstr "Data și ora"
 msgid "Basic Details"
 msgstr "Detalii de bază"
 
-#: core/classes/class.bookingpress.php:8502
+#: core/classes/class.bookingpress.php:8529
 #: core/classes/class.bookingpress_customize.php:139
-#: core/classes/class.bookingpress_customize.php:1394
-#: src/frontend/BookingForm.php:491
-#: src/frontend/BookingForm.php:1216
+#: core/classes/class.bookingpress_customize.php:1421
+#: src/frontend/BookingForm.php:500
+#: src/frontend/BookingForm.php:1225
 #@ bookingpress-appointment-booking
 msgid "Summary"
 msgstr "rezumat"
 
-#: core/classes/class.bookingpress.php:8503
+#: core/classes/class.bookingpress.php:8530
 #: core/classes/class.bookingpress_customize.php:143
-#: core/classes/class.bookingpress_customize.php:1397
+#: core/classes/class.bookingpress_customize.php:1424
 #: core/classes/class.bookingpress_services.php:359
 #: core/views/services/manage_services.php:479
-#: src/frontend/BookingForm.php:479
+#: src/frontend/BookingForm.php:488
 #: src/views/Services.php:462
 #@ bookingpress-appointment-booking
 msgid "Select Category"
 msgstr "selecteaza categoria"
 
-#: core/classes/class.bookingpress.php:8504
+#: core/classes/class.bookingpress.php:8531
 #: core/classes/class.bookingpress_customize.php:148
-#: core/classes/class.bookingpress_customize.php:1401
+#: core/classes/class.bookingpress_customize.php:1428
 #: core/views/appointment/manage_appointment.php:816
 #: core/views/appointment/manage_appointment.php:819
 #: core/views/appointment/manage_appointment.php:933
@@ -1581,7 +1581,7 @@ msgstr "selecteaza categoria"
 #: core/views/dashboard/manage_dashboard.php:718
 #: core/widgets/bookingpress-elementor-widget/bookingpress-elementor-form-widget.php:60
 #: core/widgets/bookingpress_element_add.php:70
-#: src/frontend/BookingForm.php:480
+#: src/frontend/BookingForm.php:489
 #: src/views/Appointments.php:1033
 #: src/views/Appointments.php:1035
 #: src/views/components/AppointmentModel.php:57
@@ -1589,92 +1589,92 @@ msgstr "selecteaza categoria"
 msgid "Select Service"
 msgstr "Selectați Serviciu"
 
-#: core/classes/class.bookingpress.php:8506
+#: core/classes/class.bookingpress.php:8533
 #: core/classes/class.bookingpress_customize.php:153
-#: core/classes/class.bookingpress_customize.php:1405
+#: core/classes/class.bookingpress_customize.php:1432
 #@ bookingpress-appointment-booking
 msgid "Time Slot"
 msgstr "Interval de timp"
 
-#: core/classes/class.bookingpress.php:8513
+#: core/classes/class.bookingpress.php:8540
 #: core/classes/class.bookingpress_customize.php:195
-#: core/classes/class.bookingpress_customize.php:1408
+#: core/classes/class.bookingpress_customize.php:1435
 #@ bookingpress-appointment-booking
 msgid "Your appointment booking summary"
 msgstr "Rezumatul rezervării dumneavoastră"
 
-#: core/classes/class.bookingpress.php:8514
+#: core/classes/class.bookingpress.php:8541
 #: core/classes/class.bookingpress_customize.php:196
-#: core/classes/class.bookingpress_customize.php:1409
+#: core/classes/class.bookingpress_customize.php:1436
 #: core/classes/frontend/class.bookingpress_appointment_bookings.php:5570
-#: src/frontend/BookingForm.php:508
+#: src/frontend/BookingForm.php:517
 #@ bookingpress-appointment-booking
 msgid "Select Payment Method"
 msgstr "selecteaza metoda de plata"
 
-#: core/classes/class.bookingpress.php:8530
+#: core/classes/class.bookingpress.php:8557
 #: core/classes/class.bookingpress_customize.php:186
-#: core/classes/class.bookingpress_customize.php:1454
-#: src/frontend/BookingForm.php:484
+#: core/classes/class.bookingpress_customize.php:1481
+#: src/frontend/BookingForm.php:493
 #@ bookingpress-appointment-booking
 msgid "Go Back"
 msgstr "Întoarce-te"
 
-#: core/classes/class.bookingpress.php:8531
+#: core/classes/class.bookingpress.php:8558
 #@ bookingpress-appointment-booking
 msgid "Next:"
 msgstr "Următorul:"
 
-#: core/classes/class.bookingpress.php:8532
+#: core/classes/class.bookingpress.php:8559
 #: core/classes/class.bookingpress_customize.php:188
-#: core/classes/class.bookingpress_customize.php:1456
-#: src/frontend/BookingForm.php:512
+#: core/classes/class.bookingpress_customize.php:1483
+#: src/frontend/BookingForm.php:521
 #@ bookingpress-appointment-booking
 msgid "Book Appointment"
 msgstr "Rezervați programare"
 
-#: core/classes/class.bookingpress.php:8535
+#: core/classes/class.bookingpress.php:8562
 #: core/classes/class.bookingpress_customize.php:200
-#: core/classes/class.bookingpress_customize.php:1412
-#: core/classes/class.bookingpress_settings.php:472
+#: core/classes/class.bookingpress_customize.php:1439
+#: core/classes/class.bookingpress_settings.php:471
 #: core/classes/frontend/class.bookingpress_appointment_bookings.php:5535
 #: core/views/settings/payment_setting_tab.php:137
-#: src/Vue3/Payments/Gateways/PayPalGateway.php:174
+#: src/Vue3/Payments/Gateways/PayPalGateway.php:175
 #: src/admin/Settings.php:117
-#: src/frontend/BookingForm.php:510
+#: src/frontend/BookingForm.php:519
 #: src/views/components/settings/payment_setting_tab.php:146
 #@ bookingpress-appointment-booking
 msgid "PayPal"
 msgstr "PayPal"
 
-#: core/classes/class.bookingpress.php:8536
+#: core/classes/class.bookingpress.php:8563
 #: core/classes/class.bookingpress_customize.php:201
-#: core/classes/class.bookingpress_customize.php:1413
+#: core/classes/class.bookingpress_customize.php:1440
 #: core/classes/frontend/class.bookingpress_appointment_bookings.php:5540
 #: src/Vue3/Payments/Gateways/OnSiteGateway.php:92
-#: src/frontend/BookingForm.php:509
+#: src/frontend/BookingForm.php:518
 #@ bookingpress-appointment-booking
 msgid "Pay Locally"
 msgstr "Plătiți local"
 
-#: core/classes/class.bookingpress.php:8537
+#: core/classes/class.bookingpress.php:8564
 #: core/classes/class.bookingpress_customize.php:202
-#: core/classes/class.bookingpress_customize.php:1414
+#: core/classes/class.bookingpress_customize.php:1441
 #: core/classes/frontend/class.bookingpress_appointment_bookings.php:5545
-#: src/frontend/BookingForm.php:511
+#: src/frontend/BookingForm.php:520
 #@ bookingpress-appointment-booking
 msgid "Total Amount Payable"
 msgstr "Suma totală de plătit"
 
-#: core/classes/class.bookingpress.php:8541
+#: core/classes/class.bookingpress.php:8568
 #: core/classes/class.bookingpress_customize.php:206
-#: core/classes/class.bookingpress_customize.php:1418
+#: core/classes/class.bookingpress_customize.php:1445
 #: core/classes/frontend/class.bookingpress_appointment_bookings.php:5565
 #: core/views/payment/manage_payment.php:122
 #: core/views/payment/manage_payment.php:322
 #: core/views/payment/manage_payment.php:463
 #: core/views/upgrade_latest_data.php:1045
-#: src/frontend/BookingForm.php:507
+#: src/frontend/BookingForm.php:516
 #: src/views/Appointments.php:142
 #: src/views/Appointments.php:467
 #: src/views/Appointments.php:723
@@ -1685,25 +1685,25 @@ msgstr "Suma totală de plătit"
 msgid "Appointment Details"
 msgstr "Detalii programare"
 
-#: core/classes/class.bookingpress.php:8542
+#: core/classes/class.bookingpress.php:8569
 #: core/classes/class.bookingpress_customize.php:144
-#: core/classes/class.bookingpress_customize.php:1398
+#: core/classes/class.bookingpress_customize.php:1425
 #@ bookingpress-appointment-booking
 msgid "ALL"
 msgstr "TOATE"
 
-#: core/classes/class.bookingpress.php:8566
-#: core/classes/class.bookingpress.php:8859
+#: core/classes/class.bookingpress.php:8593
+#: core/classes/class.bookingpress.php:8886
 #: core/classes/class.bookingpress_customize.php:283
-#: core/classes/class.bookingpress_customize.php:1556
+#: core/classes/class.bookingpress_customize.php:1583
 #: src/Vue3/MyBookings/MyBookings.php:669
 #@ bookingpress-appointment-booking
 msgid "My Bookings"
 msgstr "Rezervările mele"
 
-#: core/classes/class.bookingpress.php:8570
+#: core/classes/class.bookingpress.php:8597
 #: core/classes/class.bookingpress_customize.php:285
-#: core/classes/class.bookingpress_customize.php:1558
+#: core/classes/class.bookingpress_customize.php:1585
 #: core/views/appointment/manage_appointment.php:79
 #: core/views/customers/manage_customers.php:36
 #: core/views/payment/manage_payment.php:52
@@ -1720,21 +1720,21 @@ msgstr "Rezervările mele"
 msgid "Apply"
 msgstr "aplica"
 
-#: core/classes/class.bookingpress.php:8571
+#: core/classes/class.bookingpress.php:8598
 #: core/classes/class.bookingpress_customize.php:286
-#: core/classes/class.bookingpress_customize.php:1559
+#: core/classes/class.bookingpress_customize.php:1586
 #: core/views/upgrade_latest_data.php:416
 #@ bookingpress-appointment-booking
 msgid "Search appointments"
 msgstr "Căutați întâlniri"
 
-#: core/classes/class.bookingpress.php:8572
-#: core/classes/class.bookingpress.php:8573
+#: core/classes/class.bookingpress.php:8599
+#: core/classes/class.bookingpress.php:8600
 #: core/classes/class.bookingpress_customize.php:287
 #: core/classes/class.bookingpress_customize.php:288
-#: core/classes/class.bookingpress_customize.php:1560
-#: core/classes/class.bookingpress_customize.php:1561
-#: core/classes/class.bookingpress_settings.php:607
+#: core/classes/class.bookingpress_customize.php:1587
+#: core/classes/class.bookingpress_customize.php:1588
+#: core/classes/class.bookingpress_settings.php:606
 #: core/views/upgrade_latest_data.php:688
 #: core/views/upgrade_latest_data.php:983
 #: src/admin/Settings.php:148
@@ -1742,18 +1742,18 @@ msgstr "Căutați întâlniri"
 msgid "Please select date"
 msgstr "Vă rugăm să selectați data"
 
-#: core/classes/class.bookingpress.php:8574
+#: core/classes/class.bookingpress.php:8601
 #: core/classes/class.bookingpress_customize.php:289
-#: core/classes/class.bookingpress_customize.php:1562
+#: core/classes/class.bookingpress_customize.php:1589
 #: core/views/upgrade_latest_data.php:689
 #: src/Vue3/MyBookings/MyBookings.php:648
 #@ bookingpress-appointment-booking
 msgid "My Appointments"
 msgstr "Programările mele"
 
-#: core/classes/class.bookingpress.php:8575
+#: core/classes/class.bookingpress.php:8602
 #: core/classes/class.bookingpress_customize.php:290
-#: core/classes/class.bookingpress_customize.php:1563
+#: core/classes/class.bookingpress_customize.php:1590
 #: core/views/upgrade_latest_data.php:690
 #: src/Vue3/MyBookings/MyBookings.php:649
 #: src/Vue3/MyBookings/MyBookings.php:663
@@ -1762,7 +1762,7 @@ msgstr "Programările mele"
 msgid "Delete Account"
 msgstr "Șterge cont"
 
-#: core/classes/class.bookingpress.php:8576
+#: core/classes/class.bookingpress.php:8603
 #: core/views/customize/manage_form_customize.php:1091
 #: core/views/upgrade_latest_data.php:724
 #: src/Vue3/MyBookings/MyBookings.php:640
@@ -1771,12 +1771,12 @@ msgstr "Șterge cont"
 msgid "Cancel Appointment"
 msgstr "Anulează programarea"
 
-#: core/classes/class.bookingpress.php:8577
+#: core/classes/class.bookingpress.php:8604
 #@ bookingpress-appointment-booking
 msgid "Are you sure you want to cancel the appointment?"
 msgstr "Sigur doriți să anulați programarea?"
 
-#: core/classes/class.bookingpress.php:8578
+#: core/classes/class.bookingpress.php:8605
 #: core/views/customize/manage_form_customize.php:103
 #: core/views/upgrade_latest_data.php:725
 #: src/Vue3/MyBookings/MyBookings.php:643
@@ -1785,7 +1785,7 @@ msgstr "Sigur doriți să anulați programarea?"
 msgid "No"
 msgstr "Nu"
 
-#: core/classes/class.bookingpress.php:8579
+#: core/classes/class.bookingpress.php:8606
 #: core/views/customize/manage_form_customize.php:102
 #: core/views/upgrade_latest_data.php:726
 #: src/Vue3/MyBookings/MyBookings.php:642
@@ -1794,7 +1794,7 @@ msgstr "Nu"
 msgid "Yes"
 msgstr "da"
 
-#: core/classes/class.bookingpress.php:8580
+#: core/classes/class.bookingpress.php:8607
 #: core/views/appointment/manage_appointment.php:250
 #: core/views/appointment/manage_appointment.php:465
 #: core/views/dashboard/manage_dashboard.php:227
@@ -1813,7 +1813,7 @@ msgstr "da"
 msgid "ID"
 msgstr "ID"
 
-#: core/classes/class.bookingpress.php:8582
+#: core/classes/class.bookingpress.php:8609
 #: core/views/appointment/manage_appointment.php:153
 #: core/views/appointment/manage_appointment.php:255
 #: core/views/appointment/manage_appointment.php:368
@@ -1850,7 +1850,7 @@ msgstr "ID"
 msgid "Date"
 msgstr "Data"
 
-#: core/classes/class.bookingpress.php:8583
+#: core/classes/class.bookingpress.php:8610
 #: core/views/appointment/manage_appointment.php:55
 #: core/views/appointment/manage_appointment.php:234
 #: core/views/appointment/manage_appointment.php:263
@@ -1889,7 +1889,7 @@ msgstr "Data"
 msgid "Status"
 msgstr "stare"
 
-#: core/classes/class.bookingpress.php:8584
+#: core/classes/class.bookingpress.php:8611
 #: core/views/appointment/manage_appointment.php:281
 #: core/views/customize/manage_form_customize.php:1061
 #: core/views/dashboard/manage_dashboard.php:263
@@ -1902,9 +1902,9 @@ msgstr "stare"
 msgid "Payment"
 msgstr "Plată"
 
-#: core/classes/class.bookingpress.php:8585
-#: core/classes/class.bookingpress.php:8590
-#: core/classes/class.bookingpress.php:8907
+#: core/classes/class.bookingpress.php:8612
+#: core/classes/class.bookingpress.php:8617
+#: core/classes/class.bookingpress.php:8934
 #: core/views/appointment/manage_appointment.php:120
 #: core/views/appointment/manage_appointment.php:335
 #: core/views/appointment/manage_appointment.php:536
@@ -1924,7 +1924,7 @@ msgstr "Plată"
 msgid "Booking ID"
 msgstr "ID rezervare"
 
-#: core/classes/class.bookingpress.php:8586
+#: core/classes/class.bookingpress.php:8613
 #: core/views/appointment/manage_appointment.php:161
 #: core/views/appointment/manage_appointment.php:376
 #: core/views/appointment/manage_appointment.php:577
@@ -1947,7 +1947,7 @@ msgstr "ID rezervare"
 msgid "Time"
 msgstr "Timp"
 
-#: core/classes/class.bookingpress.php:8587
+#: core/classes/class.bookingpress.php:8614
 #: core/views/appointment/manage_appointment.php:227
 #: core/views/appointment/manage_appointment.php:442
 #: core/views/appointment/manage_appointment.php:643
@@ -1972,7 +1972,7 @@ msgstr "Timp"
 msgid "Payment Details"
 msgstr "Detaliile platii"
 
-#: core/classes/class.bookingpress.php:8588
+#: core/classes/class.bookingpress.php:8615
 #: core/views/appointment/manage_appointment.php:230
 #: core/views/appointment/manage_appointment.php:445
 #: core/views/appointment/manage_appointment.php:646
@@ -1993,7 +1993,7 @@ msgstr "Detaliile platii"
 msgid "Payment Method"
 msgstr "Modalitate de plată"
 
-#: core/classes/class.bookingpress.php:8589
+#: core/classes/class.bookingpress.php:8616
 #: core/views/appointment/manage_appointment.php:238
 #: core/views/appointment/manage_appointment.php:453
 #: core/views/appointment/manage_appointment.php:654
@@ -2012,68 +2012,68 @@ msgstr "Modalitate de plată"
 msgid "Total Amount"
 msgstr "Valoare totală"
 
-#: core/classes/class.bookingpress.php:8593
+#: core/classes/class.bookingpress.php:8620
 #: core/views/upgrade_latest_data.php:1132
 #@ bookingpress-appointment-booking
 msgid "Confirm Cancellation"
 msgstr "Confirmați anularea"
 
-#: core/classes/class.bookingpress.php:8674
-#: core/classes/class.bookingpress_customize.php:1469
+#: core/classes/class.bookingpress.php:8701
+#: core/classes/class.bookingpress_customize.php:1496
 #@ bookingpress-appointment-booking
 msgid "Fullname"
 msgstr "Numele complet"
 
-#: core/classes/class.bookingpress.php:8675
-#: core/classes/class.bookingpress_customize.php:1470
+#: core/classes/class.bookingpress.php:8702
+#: core/classes/class.bookingpress_customize.php:1497
 #@ bookingpress-appointment-booking
 msgid "Enter your full name"
 msgstr "Introduceți numele dvs. complet"
 
-#: core/classes/class.bookingpress.php:8676
-#: core/classes/class.bookingpress_customize.php:1471
+#: core/classes/class.bookingpress.php:8703
+#: core/classes/class.bookingpress_customize.php:1498
 #@ bookingpress-appointment-booking
 msgid "Please enter your full name"
 msgstr "Te rog sa introduci numele complet"
 
-#: core/classes/class.bookingpress.php:8685
-#: core/classes/class.bookingpress_customize.php:1482
+#: core/classes/class.bookingpress.php:8712
+#: core/classes/class.bookingpress_customize.php:1509
 #@ bookingpress-appointment-booking
 msgid "Firstname"
 msgstr "Nume"
 
-#: core/classes/class.bookingpress.php:8686
-#: core/classes/class.bookingpress_customize.php:1483
+#: core/classes/class.bookingpress.php:8713
+#: core/classes/class.bookingpress_customize.php:1510
 #@ bookingpress-appointment-booking
 msgid "Enter your firstname"
 msgstr "Introduceți prenumele dvs"
 
-#: core/classes/class.bookingpress.php:8687
-#: core/classes/class.bookingpress_customize.php:1484
+#: core/classes/class.bookingpress.php:8714
+#: core/classes/class.bookingpress_customize.php:1511
 #@ bookingpress-appointment-booking
 msgid "Please enter your firstname"
 msgstr "Vă rugăm să introduceți prenumele dvs"
 
-#: core/classes/class.bookingpress.php:8696
-#: core/classes/class.bookingpress_customize.php:1495
+#: core/classes/class.bookingpress.php:8723
+#: core/classes/class.bookingpress_customize.php:1522
 #@ bookingpress-appointment-booking
 msgid "Lastname"
 msgstr "Nume"
 
-#: core/classes/class.bookingpress.php:8697
-#: core/classes/class.bookingpress_customize.php:1496
+#: core/classes/class.bookingpress.php:8724
+#: core/classes/class.bookingpress_customize.php:1523
 #@ bookingpress-appointment-booking
 msgid "Enter your lastname"
 msgstr "Introduceți numele dvs. de familie"
 
-#: core/classes/class.bookingpress.php:8698
-#: core/classes/class.bookingpress_customize.php:1497
+#: core/classes/class.bookingpress.php:8725
+#: core/classes/class.bookingpress_customize.php:1524
 #@ bookingpress-appointment-booking
 msgid "Please enter your lastname"
 msgstr "Vă rugăm să introduceți numele de familie"
 
-#: core/classes/class.bookingpress.php:8707
-#: core/classes/class.bookingpress_customize.php:1508
+#: core/classes/class.bookingpress.php:8734
+#: core/classes/class.bookingpress_customize.php:1535
 #: src/admin/Calendar.php:165
 #: src/api/AppointmentRoutes.php:754
 #: src/api/CalendarRoutes.php:51
@@ -2082,20 +2082,20 @@ msgstr "Vă rugăm să introduceți numele de familie"
 msgid "Email Address"
 msgstr "Adresa de e-mail"
 
-#: core/classes/class.bookingpress.php:8708
-#: core/classes/class.bookingpress_customize.php:1509
+#: core/classes/class.bookingpress.php:8735
+#: core/classes/class.bookingpress_customize.php:1536
 #@ bookingpress-appointment-booking
 msgid "Enter your email address"
 msgstr "Introdu adresa ta de e-mail"
 
-#: core/classes/class.bookingpress.php:8709
-#: core/classes/class.bookingpress_customize.php:1510
+#: core/classes/class.bookingpress.php:8736
+#: core/classes/class.bookingpress_customize.php:1537
 #@ bookingpress-appointment-booking
 msgid "Please enter your email address"
 msgstr "Te rugam sa introduci adresa ta de email"
 
-#: core/classes/class.bookingpress.php:8718
-#: core/classes/class.bookingpress_customize.php:1521
+#: core/classes/class.bookingpress.php:8745
+#: core/classes/class.bookingpress_customize.php:1548
 #: src/admin/Calendar.php:166
 #: src/api/AppointmentRoutes.php:755
 #: src/api/CalendarRoutes.php:52
@@ -2104,22 +2104,22 @@ msgstr "Te rugam sa introduci adresa ta de email"
 msgid "Phone Number"
 msgstr "Număr de telefon"
 
-#: core/classes/class.bookingpress.php:8719
-#: core/classes/class.bookingpress_customize.php:1522
+#: core/classes/class.bookingpress.php:8746
+#: core/classes/class.bookingpress_customize.php:1549
 #@ bookingpress-appointment-booking
 msgid "Enter your phone number"
 msgstr "Introdu numarul tau de telefon"
 
-#: core/classes/class.bookingpress.php:8720
-#: core/classes/class.bookingpress_customize.php:1523
+#: core/classes/class.bookingpress.php:8747
+#: core/classes/class.bookingpress_customize.php:1550
 #@ bookingpress-appointment-booking
 msgid "Please enter your phone number"
 msgstr "Vă rugăm să introduceți numărul dvs. de telefon"
 
-#: core/classes/class.bookingpress.php:8729
+#: core/classes/class.bookingpress.php:8756
 #: core/classes/class.bookingpress_customers.php:1333
 #: core/classes/class.bookingpress_customers.php:1372
-#: core/classes/class.bookingpress_customize.php:1535
+#: core/classes/class.bookingpress_customize.php:1562
 #: core/views/appointment/manage_appointment.php:1156
 #: core/views/calendar/manage_calendar.php:437
 #: core/views/customers/manage_customers.php:397
@@ -2138,39 +2138,39 @@ msgstr "Vă rugăm să introduceți numărul dvs. de telefon"
 msgid "Note"
 msgstr "Notă"
 
-#: core/classes/class.bookingpress.php:8730
-#: core/classes/class.bookingpress_customize.php:1536
+#: core/classes/class.bookingpress.php:8757
+#: core/classes/class.bookingpress_customize.php:1563
 #@ bookingpress-appointment-booking
 msgid "Enter note details"
 msgstr "Introduceți detaliile notei"
 
-#: core/classes/class.bookingpress.php:8731
-#: core/classes/class.bookingpress_customize.php:1537
+#: core/classes/class.bookingpress.php:8758
+#: core/classes/class.bookingpress_customize.php:1564
 #@ bookingpress-appointment-booking
 msgid "Please enter appointment note"
 msgstr "Vă rugăm să introduceți nota de programare"
 
-#: core/classes/class.bookingpress.php:8741
+#: core/classes/class.bookingpress.php:8768
 #: core/views/upgrade_latest_data.php:1243
 #@ bookingpress-appointment-booking
 msgid "I agree with <a target=\"_blank\" href=\"#\">terms & conditions</a>"
 msgstr "Sunt de acord cu <a target=\"_blank\" href=\"#\">termenii și condițiile</a>"
 
-#: core/classes/class.bookingpress.php:8742
+#: core/classes/class.bookingpress.php:8769
 #: core/views/upgrade_latest_data.php:1245
 #@ bookingpress-appointment-booking
 msgid "Please tick this box if you want to proceed"
 msgstr "Vă rugăm să bifați această casetă dacă doriți să continuați"
 
-#: core/classes/class.bookingpress.php:8751
-#: core/classes/class.bookingpress_customize.php:1547
+#: core/classes/class.bookingpress.php:8778
+#: core/classes/class.bookingpress_customize.php:1574
 #: core/views/upgrade_latest_data.php:1255
 #@ bookingpress-appointment-booking
 msgid "Enter your username"
 msgstr "Introduceți numele de utilizator"
 
-#: core/classes/class.bookingpress.php:8752
-#: core/classes/class.bookingpress_customize.php:1548
+#: core/classes/class.bookingpress.php:8779
+#: core/classes/class.bookingpress_customize.php:1575
 #: core/views/appointment/manage_appointment.php:1111
 #: core/views/calendar/manage_calendar.php:392
 #: core/views/customers/manage_customers.php:352
@@ -2186,79 +2186,79 @@ msgstr "Introduceți numele de utilizator"
 msgid "Username"
 msgstr "Nume de utilizator"
 
-#: core/classes/class.bookingpress.php:8753
-#: core/classes/class.bookingpress_customize.php:1549
+#: core/classes/class.bookingpress.php:8780
+#: core/classes/class.bookingpress_customize.php:1576
 #: core/views/upgrade_latest_data.php:1256
 #@ bookingpress-appointment-booking
 msgid "Please enter your username"
 msgstr "Vă rugăm să introduceți numele dvs. de utilizator"
 
-#: core/classes/class.bookingpress.php:8828
+#: core/classes/class.bookingpress.php:8855
 #@ bookingpress-appointment-booking
 msgid "Book an Appointment"
 msgstr "Rezervați o programare"
 
-#: core/classes/class.bookingpress.php:8909
+#: core/classes/class.bookingpress.php:8936
 #@ bookingpress-appointment-booking
 msgid "Your Appointment Booked successfully!"
 msgstr "Întâlnirea dvs. a fost rezervată cu succes!"
 
-#: core/classes/class.bookingpress.php:8910
+#: core/classes/class.bookingpress.php:8937
 #@ bookingpress-appointment-booking
 msgid "We have sent your booking information to your email address."
 msgstr "Am trimis informațiile de rezervare pe adresa ta de e-mail."
 
-#: core/classes/class.bookingpress.php:8914
+#: core/classes/class.bookingpress.php:8941
 #@ bookingpress-appointment-booking
 msgid "Service:"
 msgstr "Serviciu:"
 
-#: core/classes/class.bookingpress.php:8918
+#: core/classes/class.bookingpress.php:8945
 #@ bookingpress-appointment-booking
 msgid "Date & Time:"
 msgstr "Data și ora:"
 
-#: core/classes/class.bookingpress.php:8922
+#: core/classes/class.bookingpress.php:8949
 #@ bookingpress-appointment-booking
 msgid "Customer Name:"
 msgstr "Numele clientului:"
 
-#: core/classes/class.bookingpress.php:8927
+#: core/classes/class.bookingpress.php:8954
 #@ bookingpress-appointment-booking
 msgid "Add to Calendar"
 msgstr "Adăugați la Calendar"
 
-#: core/classes/class.bookingpress.php:8933
+#: core/classes/class.bookingpress.php:8960
 #@ bookingpress-appointment-booking
 msgid "Thank you"
 msgstr "Mulțumesc"
 
-#: core/classes/class.bookingpress.php:8972
+#: core/classes/class.bookingpress.php:8999
 #@ bookingpress-appointment-booking
 msgid "Sorry to hear that you have requested for cancel the appointment."
 msgstr "Ne pare rău să aud că ați solicitat anularea întâlnirii."
 
-#: core/classes/class.bookingpress.php:8973
+#: core/classes/class.bookingpress.php:9000
 #@ bookingpress-appointment-booking
 msgid "We have sent an email notification for cancel appointment. So please click on the button to cancel the appointment."
 msgstr "Am trimis o notificare prin e-mail pentru anularea întâlnirii. Așa că vă rugăm să faceți clic pe butonul pentru a anula programarea."
 
-#: core/classes/class.bookingpress.php:8977
+#: core/classes/class.bookingpress.php:9004
 #@ bookingpress-appointment-booking
 msgid "Appointment canceled"
 msgstr "Numirea anulată"
 
-#: core/classes/class.bookingpress.php:9017
+#: core/classes/class.bookingpress.php:9044
 #@ bookingpress-appointment-booking
 msgid "Sorry! Something went wrong. Your payment has been failed."
 msgstr "Îmi pare rău! Ceva n-a mers bine. Plata dvs. a eșuat."
 
-#: core/classes/class.bookingpress.php:9021
+#: core/classes/class.bookingpress.php:9048
 #@ bookingpress-appointment-booking
 msgid "Cancel Payment"
 msgstr "Anulați plata"
 
-#: core/classes/class.bookingpress.php:9061
+#: core/classes/class.bookingpress.php:9088
 #: core/views/customize/manage_form_customize.php:980
 #: core/views/upgrade_latest_data.php:1117
 #: src/views/Customize_form.php:1052
@@ -2266,9 +2266,9 @@ msgstr "Anulați plata"
 msgid "Appointment cancellation confirmation"
 msgstr "Confirmare anulare programare"
 
-#: core/classes/class.bookingpress.php:9396
-#: core/classes/class.bookingpress.php:9461
-#: core/classes/class.bookingpress.php:9504
+#: core/classes/class.bookingpress.php:9423
+#: core/classes/class.bookingpress.php:9488
+#: core/classes/class.bookingpress.php:9531
 #: core/classes/class.bookingpress_addons.php:106
 #: core/classes/class.bookingpress_appointment.php:63
 #: core/classes/class.bookingpress_appointment.php:127
@@ -2301,7 +2301,7 @@ msgstr "Confirmare anulare programare"
 #: core/classes/class.bookingpress_customize.php:490
 #: core/classes/class.bookingpress_customize.php:561
 #: core/classes/class.bookingpress_customize.php:650
-#: core/classes/class.bookingpress_customize.php:747
+#: core/classes/class.bookingpress_customize.php:774
 #: core/classes/class.bookingpress_dashboard.php:150
 #: core/classes/class.bookingpress_dashboard.php:308
 #: core/classes/class.bookingpress_dashboard.php:431
@@ -2341,42 +2341,42 @@ msgstr "Confirmare anulare programare"
 #: core/classes/class.bookingpress_services.php:1690
 #: core/classes/class.bookingpress_services.php:1747
 #: core/classes/class.bookingpress_services.php:1832
-#: core/classes/class.bookingpress_settings.php:134
-#: core/classes/class.bookingpress_settings.php:1091
-#: core/classes/class.bookingpress_settings.php:1133
-#: core/classes/class.bookingpress_settings.php:1212
-#: core/classes/class.bookingpress_settings.php:1376
-#: core/classes/class.bookingpress_settings.php:1445
-#: core/classes/class.bookingpress_settings.php:1491
-#: core/classes/class.bookingpress_settings.php:1542
-#: core/classes/class.bookingpress_settings.php:3145
-#: core/classes/class.bookingpress_settings.php:3222
-#: core/classes/class.bookingpress_settings.php:3334
-#: core/classes/class.bookingpress_settings.php:3461
-#: core/classes/class.bookingpress_settings.php:3631
-#: core/classes/class.bookingpress_settings.php:3696
-#: core/classes/class.bookingpress_settings.php:3734
-#: core/classes/class.bookingpress_settings.php:3769
+#: core/classes/class.bookingpress_settings.php:133
+#: core/classes/class.bookingpress_settings.php:1090
+#: core/classes/class.bookingpress_settings.php:1132
+#: core/classes/class.bookingpress_settings.php:1211
+#: core/classes/class.bookingpress_settings.php:1375
+#: core/classes/class.bookingpress_settings.php:1444
+#: core/classes/class.bookingpress_settings.php:1490
+#: core/classes/class.bookingpress_settings.php:1541
+#: core/classes/class.bookingpress_settings.php:3144
+#: core/classes/class.bookingpress_settings.php:3221
+#: core/classes/class.bookingpress_settings.php:3333
+#: core/classes/class.bookingpress_settings.php:3460
+#: core/classes/class.bookingpress_settings.php:3630
+#: core/classes/class.bookingpress_settings.php:3695
+#: core/classes/class.bookingpress_settings.php:3733
+#: core/classes/class.bookingpress_settings.php:3768
 #@ bookingpress-appointment-booking
 msgid "Sorry. Something went wrong while processing the request"
 msgstr "Îmi pare rău. A apărut o eroare la procesarea solicitării"
 
-#: core/classes/class.bookingpress.php:9477
+#: core/classes/class.bookingpress.php:9504
 #: src/api/SettingsRoutes.php:785
 #@ bookingpress-appointment-booking
 msgid "Debug Logs Cleared Successfully."
 msgstr "Jurnalele de depanare au fost șterse cu succes."
 
-#: core/classes/class.bookingpress.php:9564
+#: core/classes/class.bookingpress.php:9591
 #: src/api/SettingsRoutes.php:760
 #@ bookingpress-appointment-booking
 msgid "log download successfully"
 msgstr "descărcarea jurnalului cu succes"
 
 #: core/classes/class.bookingpress.php:8038
-#: core/classes/class.bookingpress.php:8104
-#: core/classes/class.bookingpress.php:8155
-#: core/classes/class.bookingpress.php:11024
+#: core/classes/class.bookingpress.php:8123
+#: core/classes/class.bookingpress.php:8182
+#: core/classes/class.bookingpress.php:11051
 #: core/classes/class.bookingpress_appointment.php:2157
 #: core/classes/class.bookingpress_services.php:1174
 #: core/views/services/manage_services.php:501
@@ -2389,24 +2389,24 @@ msgid "Mins"
 msgstr "Min"
 
 #: core/classes/class.bookingpress.php:8050
-#: core/classes/class.bookingpress.php:8116
-#: core/classes/class.bookingpress.php:8167
-#: core/classes/class.bookingpress.php:11026
+#: core/classes/class.bookingpress.php:8135
+#: core/classes/class.bookingpress.php:8194
+#: core/classes/class.bookingpress.php:11053
 #: core/classes/class.bookingpress_appointment.php:1961
 #: core/classes/class.bookingpress_appointment.php:2174
 #: core/classes/class.bookingpress_dashboard.php:534
 #: core/classes/frontend/class.bookingpress_appointment_bookings.php:3656
 #: src/abilities/Base.php:175
 #: src/api/AppointmentRoutes.php:526
-#: src/api/DashboardRoutes.php:152
+#: src/api/DashboardRoutes.php:166
 #@ bookingpress-appointment-booking
 msgid "Days"
 msgstr "Zile"
 
 #: core/classes/class.bookingpress.php:8044
-#: core/classes/class.bookingpress.php:8110
-#: core/classes/class.bookingpress.php:8161
-#: core/classes/class.bookingpress.php:11028
+#: core/classes/class.bookingpress.php:8129
+#: core/classes/class.bookingpress.php:8188
+#: core/classes/class.bookingpress.php:11055
 #: core/classes/class.bookingpress_appointment.php:2166
 #: core/classes/class.bookingpress_appointment.php:2171
 #: core/classes/class.bookingpress_services.php:1181
@@ -2590,9 +2590,9 @@ msgstr "Vă rugăm să selectați pagina"
 #: core/classes/class.bookingpress_appointment.php:767
 #: core/classes/class.bookingpress_appointment.php:930
 #: core/classes/class.bookingpress_customers.php:661
-#: core/classes/class.bookingpress_settings.php:728
-#: core/classes/class.bookingpress_settings.php:744
-#: core/classes/class.bookingpress_settings.php:760
+#: core/classes/class.bookingpress_settings.php:727
+#: core/classes/class.bookingpress_settings.php:743
+#: core/classes/class.bookingpress_settings.php:759
 #: src/admin/Customer.php:223
 #: src/admin/Settings.php:173
 #: src/admin/Settings.php:178
@@ -2653,15 +2653,15 @@ msgid "Appointment status changed successfully"
 msgstr "Starea întâlnirii s-a schimbat cu succes"
 
 #: core/classes/class.bookingpress.php:8047
-#: core/classes/class.bookingpress.php:8113
-#: core/classes/class.bookingpress.php:8164
+#: core/classes/class.bookingpress.php:8132
+#: core/classes/class.bookingpress.php:8191
 #: core/classes/class.bookingpress_appointment.php:1959
 #: core/classes/class.bookingpress_dashboard.php:532
 #: core/views/calendar/manage_calendar.php:43
 #: src/abilities/Base.php:173
 #: src/admin/Calendar.php:99
 #: src/api/AppointmentRoutes.php:524
-#: src/api/DashboardRoutes.php:150
+#: src/api/DashboardRoutes.php:164
 #@ bookingpress-appointment-booking
 msgid "Day"
 msgstr "Zi"
@@ -2673,7 +2673,7 @@ msgstr "Zi"
 #: core/views/settings/notification_setting_tab.php:257
 #: core/views/settings/notification_setting_tab.php:309
 #: src/api/AppointmentRoutes.php:562
-#: src/api/DashboardRoutes.php:183
+#: src/api/DashboardRoutes.php:197
 #: src/views/components/RescheduleModel.php:44
 #: src/views/components/settings/notification_setting_tab.php:207
 #: src/views/components/settings/notification_setting_tab.php:260
@@ -2689,8 +2689,8 @@ msgid "Appointment has been deleted successfully."
 msgstr "Numirea a fost ștearsă cu succes."
 
 #: core/classes/class.bookingpress.php:8035
-#: core/classes/class.bookingpress.php:8101
-#: core/classes/class.bookingpress.php:8152
+#: core/classes/class.bookingpress.php:8120
+#: core/classes/class.bookingpress.php:8179
 #: core/classes/class.bookingpress_appointment.php:2155
 #: core/classes/class.bookingpress_services.php:1171
 #: src/api/ServicesRoutes.php:165
@@ -2699,8 +2699,8 @@ msgid "Min"
 msgstr "Min"
 
 #: core/classes/class.bookingpress.php:8041
-#: core/classes/class.bookingpress.php:8107
-#: core/classes/class.bookingpress.php:8158
+#: core/classes/class.bookingpress.php:8126
+#: core/classes/class.bookingpress.php:8185
 #: core/classes/class.bookingpress_appointment.php:2164
 #: core/classes/class.bookingpress_services.php:1178
 #: src/api/ServicesRoutes.php:167
@@ -2751,7 +2751,7 @@ msgstr "Vă rugăm să introduceți numele de familie"
 #: core/classes/class.bookingpress_customers.php:666
 #: core/classes/frontend/class.bookingpress_appointment_bookings.php:5773
 #: src/admin/Customer.php:228
-#: src/frontend/BookingForm.php:975
+#: src/frontend/BookingForm.php:984
 #@ bookingpress-appointment-booking
 msgid "Please enter valid email address"
 msgstr "Vă rugăm să introduceți o adresă de e-mail validă"
@@ -2764,8 +2764,8 @@ msgstr "Detaliile utilizatorilor au fost preluate cu succes."
 #: core/classes/class.bookingpress_customers.php:99
 #: core/classes/class.bookingpress_customers.php:1232
 #: core/classes/class.bookingpress_services.php:270
-#: core/classes/class.bookingpress_settings.php:1585
-#: src/api/CustomerRoutes.php:194
+#: core/classes/class.bookingpress_settings.php:1584
+#: src/api/CustomerRoutes.php:195
 #: src/api/ServicesRoutes.php:582
 #@ bookingpress-appointment-booking
 msgid "Something went wrong while updating the file"
@@ -2846,14 +2846,14 @@ msgid "Don't show again"
 msgstr "Nu mai arăta"
 
 #: core/classes/class.bookingpress_customize.php:187
-#: core/classes/class.bookingpress_customize.php:1455
+#: core/classes/class.bookingpress_customize.php:1482
 #: core/views/frontend/appointment_my_appointments.php:596
 #: core/views/wizard/manage_wizard.php:121
 #: core/views/wizard/manage_wizard.php:270
 #: core/views/wizard/manage_wizard.php:342
 #: core/views/wizard/manage_wizard.php:428
 #: src/Vue3/MyBookings/MyBookings.php:638
-#: src/frontend/BookingForm.php:483
+#: src/frontend/BookingForm.php:492
 #: src/views/Wizard.php:120
 #: src/views/Wizard.php:270
 #: src/views/Wizard.php:343
@@ -2870,7 +2870,7 @@ msgid "Field Settings Data Retrieved Successfully"
 msgstr "Datele despre setările câmpului au fost preluate cu succes"
 
 #: core/classes/class.bookingpress_customize.php:448
-#: core/classes/class.bookingpress_customize.php:816
+#: core/classes/class.bookingpress_customize.php:843
 #@ bookingpress-appointment-booking
 msgid "Customize settings updated successfully."
 msgstr "Personalizați setările actualizate cu succes."
@@ -2880,12 +2880,12 @@ msgstr "Personalizați setările actualizate cu succes."
 msgid "Field position has been changed successfully."
 msgstr "Poziția câmpului a fost schimbată cu succes."
 
-#: core/classes/class.bookingpress_customize.php:725
+#: core/classes/class.bookingpress_customize.php:752
 #@ bookingpress-appointment-booking
 msgid "Field Settings Data Saved Successfully"
 msgstr "Datele despre setările câmpului au fost salvate cu succes"
 
-#: core/classes/class.bookingpress_customize.php:1030
+#: core/classes/class.bookingpress_customize.php:1057
 #@ bookingpress-appointment-booking
 msgid "Customization settings saved successfully."
 msgstr "Setările de personalizare au fost salvate cu succes."
@@ -3032,8 +3032,8 @@ msgstr "Setați extensii pentru a valida fișierul."
 #: core/classes/class.bookingpress_customers.php:1227
 #: core/classes/class.bookingpress_fileupload_class.php:175
 #: core/classes/class.bookingpress_services.php:264
-#: core/classes/class.bookingpress_settings.php:1580
-#: src/api/CustomerRoutes.php:187
+#: core/classes/class.bookingpress_settings.php:1579
+#: src/api/CustomerRoutes.php:188
 #: src/api/ServicesRoutes.php:575
 #@ bookingpress-appointment-booking
 msgid "Invalid file extension. Please select valid file"
@@ -3254,11 +3254,11 @@ msgid "Please enter price"
 msgstr "Vă rugăm să introduceți prețul"
 
 #: core/classes/class.bookingpress_services.php:1095
-#: core/classes/class.bookingpress_settings.php:1043
+#: core/classes/class.bookingpress_settings.php:1042
 #: core/views/appointment/manage_appointment.php:59
 #: core/views/payment/manage_payment.php:42
 #: src/admin/Settings.php:142
-#: src/frontend/BookingForm.php:487
+#: src/frontend/BookingForm.php:496
 #: src/views/Appointments.php:69
 #: src/views/Payments.php:47
 #@ bookingpress-appointment-booking
@@ -3357,397 +3357,397 @@ msgstr "Serviciu duplicat cu succes"
 msgid "No service found..."
 msgstr "Nu a fost găsit niciun serviciu..."
 
-#: core/classes/class.bookingpress_settings.php:150
+#: core/classes/class.bookingpress_settings.php:149
 #: src/api/SettingsRoutes.php:646
 #@ bookingpress-appointment-booking
 msgid "Sign out successfully."
 msgstr "Deconectați-vă cu succes."
 
-#: core/classes/class.bookingpress_settings.php:300
+#: core/classes/class.bookingpress_settings.php:299
 #: src/admin/Settings.php:95
 #@ bookingpress-appointment-booking
 msgid "SSL"
 msgstr "SSl"
 
-#: core/classes/class.bookingpress_settings.php:304
+#: core/classes/class.bookingpress_settings.php:303
 #: src/admin/Settings.php:96
 #@ bookingpress-appointment-booking
 msgid "TLS"
 msgstr "TLS"
 
 #: core/classes/class.bookingpress.php:398
-#: core/classes/class.bookingpress_settings.php:308
+#: core/classes/class.bookingpress_settings.php:307
 #: src/admin/Settings.php:97
 #@ bookingpress-appointment-booking
 msgid "Disabled"
 msgstr "Dezactivat"
 
-#: core/classes/class.bookingpress_settings.php:314
+#: core/classes/class.bookingpress_settings.php:313
 #: src/admin/Settings.php:66
 #@ bookingpress-appointment-booking
 msgid "5 min"
 msgstr "5 minute"
 
-#: core/classes/class.bookingpress_settings.php:318
+#: core/classes/class.bookingpress_settings.php:317
 #: src/admin/Settings.php:67
 #@ bookingpress-appointment-booking
 msgid "10 min"
 msgstr "10 minute"
 
-#: core/classes/class.bookingpress_settings.php:322
+#: core/classes/class.bookingpress_settings.php:321
 #: src/admin/Settings.php:68
 #@ bookingpress-appointment-booking
 msgid "15 min"
 msgstr "15 minute"
 
-#: core/classes/class.bookingpress_settings.php:326
+#: core/classes/class.bookingpress_settings.php:325
 #: src/admin/Settings.php:69
 #@ bookingpress-appointment-booking
 msgid "20 min"
 msgstr "20 min"
 
-#: core/classes/class.bookingpress_settings.php:330
+#: core/classes/class.bookingpress_settings.php:329
 #: src/admin/Settings.php:70
 #@ bookingpress-appointment-booking
 msgid "25 min"
 msgstr "25 min"
 
-#: core/classes/class.bookingpress_settings.php:334
+#: core/classes/class.bookingpress_settings.php:333
 #: src/admin/Settings.php:71
 #@ bookingpress-appointment-booking
 msgid "30 min"
 msgstr "30 minute"
 
-#: core/classes/class.bookingpress_settings.php:338
+#: core/classes/class.bookingpress_settings.php:337
 #: src/admin/Settings.php:72
 #@ bookingpress-appointment-booking
 msgid "35 min"
 msgstr "35 min"
 
-#: core/classes/class.bookingpress_settings.php:342
+#: core/classes/class.bookingpress_settings.php:341
 #: src/admin/Settings.php:73
 #@ bookingpress-appointment-booking
 msgid "40 min"
 msgstr "40 min"
 
-#: core/classes/class.bookingpress_settings.php:346
+#: core/classes/class.bookingpress_settings.php:345
 #: src/admin/Settings.php:74
 #@ bookingpress-appointment-booking
 msgid "45 min"
 msgstr "45 min"
 
-#: core/classes/class.bookingpress_settings.php:350
+#: core/classes/class.bookingpress_settings.php:349
 #: src/admin/Settings.php:75
 #@ bookingpress-appointment-booking
 msgid "50 min"
 msgstr "50 min"
 
-#: core/classes/class.bookingpress_settings.php:354
+#: core/classes/class.bookingpress_settings.php:353
 #: src/admin/Settings.php:76
 #@ bookingpress-appointment-booking
 msgid "55 min"
 msgstr "55 min"
 
-#: core/classes/class.bookingpress_settings.php:358
+#: core/classes/class.bookingpress_settings.php:357
 #: src/admin/Settings.php:77
 #@ bookingpress-appointment-booking
 msgid "1 h"
 msgstr "1 h"
 
-#: core/classes/class.bookingpress_settings.php:362
+#: core/classes/class.bookingpress_settings.php:361
 #: src/admin/Settings.php:78
 #@ bookingpress-appointment-booking
 msgid "1 h 30 min"
 msgstr "1 h 30 min"
 
-#: core/classes/class.bookingpress_settings.php:366
+#: core/classes/class.bookingpress_settings.php:365
 #: src/admin/Settings.php:79
 #@ bookingpress-appointment-booking
 msgid "2 h"
 msgstr "2 h"
 
-#: core/classes/class.bookingpress_settings.php:370
+#: core/classes/class.bookingpress_settings.php:369
 #: src/admin/Settings.php:80
 #@ bookingpress-appointment-booking
 msgid "2 h 30 min"
 msgstr "2 h 30 min"
 
-#: core/classes/class.bookingpress_settings.php:374
+#: core/classes/class.bookingpress_settings.php:373
 #: src/admin/Settings.php:81
 #@ bookingpress-appointment-booking
 msgid "3 h"
 msgstr "3 h"
 
-#: core/classes/class.bookingpress_settings.php:378
+#: core/classes/class.bookingpress_settings.php:377
 #: src/admin/Settings.php:82
 #@ bookingpress-appointment-booking
 msgid "3 h 30 min"
 msgstr "3 h 30 min"
 
-#: core/classes/class.bookingpress_settings.php:382
+#: core/classes/class.bookingpress_settings.php:381
 #: src/admin/Settings.php:83
 #@ bookingpress-appointment-booking
 msgid "4 h"
 msgstr "4 h"
 
-#: core/classes/class.bookingpress_settings.php:386
+#: core/classes/class.bookingpress_settings.php:385
 #: src/admin/Settings.php:84
 #@ bookingpress-appointment-booking
 msgid "4 h 30 min"
 msgstr "4 h 30 min"
 
-#: core/classes/class.bookingpress_settings.php:390
+#: core/classes/class.bookingpress_settings.php:389
 #: src/admin/Settings.php:85
 #@ bookingpress-appointment-booking
 msgid "5 h"
 msgstr "5 h"
 
-#: core/classes/class.bookingpress_settings.php:394
+#: core/classes/class.bookingpress_settings.php:393
 #: src/admin/Settings.php:86
 #@ bookingpress-appointment-booking
 msgid "5 h 30 min"
 msgstr "5 h 30 min"
 
-#: core/classes/class.bookingpress_settings.php:398
+#: core/classes/class.bookingpress_settings.php:397
 #: src/admin/Settings.php:87
 #@ bookingpress-appointment-booking
 msgid "6 h"
 msgstr "6 h"
 
-#: core/classes/class.bookingpress_settings.php:402
+#: core/classes/class.bookingpress_settings.php:401
 #: src/admin/Settings.php:88
 #@ bookingpress-appointment-booking
 msgid "6 h 30 min"
 msgstr "6 h 30 min"
 
-#: core/classes/class.bookingpress_settings.php:406
+#: core/classes/class.bookingpress_settings.php:405
 #: src/admin/Settings.php:89
 #@ bookingpress-appointment-booking
 msgid "7 h"
 msgstr "7 h"
 
-#: core/classes/class.bookingpress_settings.php:410
+#: core/classes/class.bookingpress_settings.php:409
 #: src/admin/Settings.php:90
 #@ bookingpress-appointment-booking
 msgid "7 h 30 min"
 msgstr "7 h 30 min"
 
-#: core/classes/class.bookingpress_settings.php:414
+#: core/classes/class.bookingpress_settings.php:413
 #: src/admin/Settings.php:91
 #@ bookingpress-appointment-booking
 msgid "8 h"
 msgstr "8 h"
 
-#: core/classes/class.bookingpress_settings.php:420
-#: core/classes/class.bookingpress_settings.php:425
+#: core/classes/class.bookingpress_settings.php:419
+#: core/classes/class.bookingpress_settings.php:424
 #: src/admin/Settings.php:101
 #: src/admin/Settings.php:102
 #@ bookingpress-appointment-booking
 msgid "Before value"
 msgstr "Înainte de valoare"
 
-#: core/classes/class.bookingpress_settings.php:425
-#: core/classes/class.bookingpress_settings.php:435
+#: core/classes/class.bookingpress_settings.php:424
+#: core/classes/class.bookingpress_settings.php:434
 #: src/admin/Settings.php:102
 #: src/admin/Settings.php:104
 #@ bookingpress-appointment-booking
 msgid "separated with space"
 msgstr "separate cu spațiul"
 
-#: core/classes/class.bookingpress_settings.php:430
-#: core/classes/class.bookingpress_settings.php:435
+#: core/classes/class.bookingpress_settings.php:429
+#: core/classes/class.bookingpress_settings.php:434
 #: src/admin/Settings.php:103
 #: src/admin/Settings.php:104
 #@ bookingpress-appointment-booking
 msgid "After value"
 msgstr "După valoare"
 
-#: core/classes/class.bookingpress_settings.php:442
+#: core/classes/class.bookingpress_settings.php:441
 #: src/admin/Settings.php:108
 #@ bookingpress-appointment-booking
 msgid "Comma-Dot"
 msgstr "virgulă-punct"
 
-#: core/classes/class.bookingpress_settings.php:447
+#: core/classes/class.bookingpress_settings.php:446
 #: src/admin/Settings.php:109
 #@ bookingpress-appointment-booking
 msgid "Dot-Comma"
 msgstr "Punct-virgulă"
 
-#: core/classes/class.bookingpress_settings.php:452
+#: core/classes/class.bookingpress_settings.php:451
 #: src/admin/Settings.php:110
 #@ bookingpress-appointment-booking
 msgid "Space-Dot"
 msgstr "Spațiu-Punc"
 
-#: core/classes/class.bookingpress_settings.php:457
+#: core/classes/class.bookingpress_settings.php:456
 #: src/admin/Settings.php:111
 #@ bookingpress-appointment-booking
 msgid "Space-Comma"
 msgstr "Spațiu-virgulă"
 
-#: core/classes/class.bookingpress_settings.php:462
-#: core/classes/class.bookingpress_settings.php:1047
+#: core/classes/class.bookingpress_settings.php:461
+#: core/classes/class.bookingpress_settings.php:1046
 #: src/admin/Settings.php:112
 #: src/admin/Settings.php:143
 #@ bookingpress-appointment-booking
 msgid "Custom"
 msgstr "Personalizat"
 
-#: core/classes/class.bookingpress_settings.php:468
+#: core/classes/class.bookingpress_settings.php:467
 #: src/admin/Settings.php:116
 #@ bookingpress-appointment-booking
 msgid "On-site"
 msgstr "Pe site-ul"
 
-#: core/classes/class.bookingpress_settings.php:561
+#: core/classes/class.bookingpress_settings.php:560
 #: src/admin/Settings.php:124
 #@ bookingpress-appointment-booking
 msgid "I am sorry! The selected currency is not supported by PayPal payment gateway. Please proceed with another available payment method."
 msgstr "Îmi pare rău! Moneda selectată nu este acceptată de gateway-ul de plată PayPal. Vă rugăm să continuați cu o altă metodă de plată disponibilă."
 
-#: core/classes/class.bookingpress_settings.php:562
+#: core/classes/class.bookingpress_settings.php:561
 #: src/admin/Settings.php:125
 #@ bookingpress-appointment-booking
 msgid "I am sorry! This email address is already exists. Please enter another email address."
 msgstr "Îmi pare rău! Această adresă de e-mail există deja. Vă rugăm să introduceți o altă adresă de e-mail."
 
-#: core/classes/class.bookingpress_settings.php:566
+#: core/classes/class.bookingpress_settings.php:565
 #: src/admin/Settings.php:129
 #@ bookingpress-appointment-booking
 msgid "Please select any service to book the appointment"
 msgstr "Vă rugăm să selectați orice serviciu pentru a rezerva programarea"
 
-#: core/classes/class.bookingpress_settings.php:567
+#: core/classes/class.bookingpress_settings.php:566
 #: src/admin/Settings.php:130
 #@ bookingpress-appointment-booking
 msgid "Oops! There is no payment method available."
 msgstr "Hopa! Nu există nicio metodă de plată disponibilă."
 
-#: core/classes/class.bookingpress_settings.php:569
+#: core/classes/class.bookingpress_settings.php:568
 #: src/admin/Settings.php:132
 #@ bookingpress-appointment-booking
 msgid "This is a cancel appointment confirmation message"
 msgstr "Acesta este un mesaj de confirmare pentru anularea întâlnirii"
 
-#: core/classes/class.bookingpress_settings.php:570
+#: core/classes/class.bookingpress_settings.php:569
 #: src/admin/Settings.php:133
 #@ bookingpress-appointment-booking
 msgid "No appointment available for the cancel"
 msgstr "Nu există o programare disponibilă pentru anulare"
 
-#: core/classes/class.bookingpress_settings.php:600
+#: core/classes/class.bookingpress_settings.php:599
 #: src/admin/Settings.php:147
 #@ bookingpress-appointment-booking
 msgid "Please enter name"
 msgstr "Vă rugăm să introduceți numele"
 
-#: core/classes/class.bookingpress_settings.php:618
+#: core/classes/class.bookingpress_settings.php:617
 #: src/admin/Settings.php:152
 #@ bookingpress-appointment-booking
 msgid "Please enter company name"
 msgstr "Vă rugăm să introduceți numele companiei"
 
-#: core/classes/class.bookingpress_settings.php:625
+#: core/classes/class.bookingpress_settings.php:624
 #: src/admin/Settings.php:153
 #@ bookingpress-appointment-booking
 msgid "Please enter company address"
 msgstr "Vă rugăm să introduceți adresa companiei"
 
-#: core/classes/class.bookingpress_settings.php:632
+#: core/classes/class.bookingpress_settings.php:631
 #: src/admin/Settings.php:154
 #@ bookingpress-appointment-booking
 msgid "Please enter company website"
 msgstr "Vă rugăm să introduceți site-ul companiei"
 
-#: core/classes/class.bookingpress_settings.php:639
+#: core/classes/class.bookingpress_settings.php:638
 #: src/admin/Settings.php:155
 #@ bookingpress-appointment-booking
 msgid "Please enter phone number"
 msgstr "Vă rugăm să introduceți numărul de telefon"
 
-#: core/classes/class.bookingpress_settings.php:648
+#: core/classes/class.bookingpress_settings.php:647
 #: src/admin/Settings.php:159
 #@ bookingpress-appointment-booking
 msgid "Please enter sender name"
 msgstr "Vă rugăm să introduceți numele expeditorului"
 
-#: core/classes/class.bookingpress_settings.php:655
+#: core/classes/class.bookingpress_settings.php:654
 #: src/admin/Settings.php:160
 #@ bookingpress-appointment-booking
 msgid "Please enter sender email"
 msgstr "Vă rugăm să introduceți adresa de e-mail a expeditorului"
 
-#: core/classes/class.bookingpress_settings.php:662
+#: core/classes/class.bookingpress_settings.php:661
 #: src/admin/Settings.php:161
 #@ bookingpress-appointment-booking
 msgid "Please enter sender url"
 msgstr "Vă rugăm să introduceți adresa URL a expeditorului"
 
-#: core/classes/class.bookingpress_settings.php:669
+#: core/classes/class.bookingpress_settings.php:668
 #: src/admin/Settings.php:162
 #@ bookingpress-appointment-booking
 msgid "Please enter admin email"
 msgstr "Vă rugăm să introduceți adresa de e-mail de administrator"
 
-#: core/classes/class.bookingpress_settings.php:676
+#: core/classes/class.bookingpress_settings.php:675
 #: src/admin/Settings.php:163
 #@ bookingpress-appointment-booking
 msgid "Please enter successfull redirection url"
 msgstr "Vă rugăm să introduceți adresa URL de redirecționare"
 
-#: core/classes/class.bookingpress_settings.php:683
+#: core/classes/class.bookingpress_settings.php:682
 #: src/admin/Settings.php:164
 #@ bookingpress-appointment-booking
 msgid "Please enter cancel redirection url"
 msgstr "Vă rugăm să introduceți adresa URL de redirecționare pentru anulare"
 
-#: core/classes/class.bookingpress_settings.php:690
+#: core/classes/class.bookingpress_settings.php:689
 #: src/admin/Settings.php:165
 #@ bookingpress-appointment-booking
 msgid "Please enter smtp port"
 msgstr "Vă rugăm să introduceți portul smtp"
 
-#: core/classes/class.bookingpress_settings.php:697
+#: core/classes/class.bookingpress_settings.php:696
 #: src/admin/Settings.php:166
 #@ bookingpress-appointment-booking
 msgid "Please enter smtp host"
 msgstr "Vă rugăm să introduceți smtp host"
 
-#: core/classes/class.bookingpress_settings.php:704
+#: core/classes/class.bookingpress_settings.php:703
 #: src/admin/Settings.php:167
 #@ bookingpress-appointment-booking
 msgid "Please enter smtp secure"
 msgstr "Vă rugăm să introduceți smtp secure"
 
-#: core/classes/class.bookingpress_settings.php:711
+#: core/classes/class.bookingpress_settings.php:710
 #: src/admin/Settings.php:168
 #@ bookingpress-appointment-booking
 msgid "Please enter gmail client ID"
 msgstr "Introduceți ID-ul clientului Gmail"
 
-#: core/classes/class.bookingpress_settings.php:718
+#: core/classes/class.bookingpress_settings.php:717
 #: src/admin/Settings.php:169
 #@ bookingpress-appointment-booking
 msgid "Please enter gmail client secret"
 msgstr "Vă rugăm să introduceți secretul clientului Gmail"
 
-#: core/classes/class.bookingpress_settings.php:735
-#: core/classes/class.bookingpress_settings.php:751
-#: core/classes/class.bookingpress_settings.php:767
-#: core/classes/class.bookingpress_settings.php:829
-#: core/classes/class.bookingpress_settings.php:836
-#: core/classes/class.bookingpress_settings.php:843
-#: core/classes/class.bookingpress_settings.php:850
-#: core/classes/class.bookingpress_settings.php:857
-#: core/classes/class.bookingpress_settings.php:864
-#: core/classes/class.bookingpress_settings.php:871
-#: core/classes/class.bookingpress_settings.php:878
-#: core/classes/class.bookingpress_settings.php:885
-#: core/classes/class.bookingpress_settings.php:892
-#: core/classes/class.bookingpress_settings.php:899
-#: core/classes/class.bookingpress_settings.php:906
-#: core/classes/class.bookingpress_settings.php:913
+#: core/classes/class.bookingpress_settings.php:734
+#: core/classes/class.bookingpress_settings.php:750
+#: core/classes/class.bookingpress_settings.php:766
+#: core/classes/class.bookingpress_settings.php:828
+#: core/classes/class.bookingpress_settings.php:835
+#: core/classes/class.bookingpress_settings.php:842
+#: core/classes/class.bookingpress_settings.php:849
+#: core/classes/class.bookingpress_settings.php:856
+#: core/classes/class.bookingpress_settings.php:863
+#: core/classes/class.bookingpress_settings.php:870
+#: core/classes/class.bookingpress_settings.php:877
+#: core/classes/class.bookingpress_settings.php:884
+#: core/classes/class.bookingpress_settings.php:891
+#: core/classes/class.bookingpress_settings.php:898
+#: core/classes/class.bookingpress_settings.php:905
+#: core/classes/class.bookingpress_settings.php:912
 #: src/admin/Settings.php:174
 #: src/admin/Settings.php:179
 #: src/admin/Settings.php:184
@@ -3756,174 +3756,174 @@ msgstr "Vă rugăm să introduceți secretul clientului Gmail"
 msgid "Please enter message"
 msgstr "Vă rugăm să introduceți mesajul"
 
-#: core/classes/class.bookingpress_settings.php:776
+#: core/classes/class.bookingpress_settings.php:775
 #: src/admin/Settings.php:188
 #@ bookingpress-appointment-booking
 msgid "Please enter merchant email"
 msgstr "Vă rugăm să introduceți adresa de e-mail a comerciantului"
 
-#: core/classes/class.bookingpress_settings.php:783
+#: core/classes/class.bookingpress_settings.php:782
 #: src/admin/Settings.php:189
 #@ bookingpress-appointment-booking
 msgid "Please enter api username"
 msgstr "Vă rugăm să introduceți numele de utilizator api"
 
-#: core/classes/class.bookingpress_settings.php:804
+#: core/classes/class.bookingpress_settings.php:803
 #: src/admin/Settings.php:192
 #@ bookingpress-appointment-booking
 msgid "Please enter api password"
 msgstr "Vă rugăm să introduceți parola API"
 
-#: core/classes/class.bookingpress_settings.php:811
+#: core/classes/class.bookingpress_settings.php:810
 #: src/admin/Settings.php:193
 #@ bookingpress-appointment-booking
 msgid "Please enter api signature"
 msgstr "Vă rugăm să introduceți semnătura API"
 
-#: core/classes/class.bookingpress_settings.php:820
+#: core/classes/class.bookingpress_settings.php:819
 #: src/admin/Settings.php:197
 #@ bookingpress-appointment-booking
 msgid "Please enter holiday reason"
 msgstr "Vă rugăm să introduceți motivul vacanței"
 
-#: core/classes/class.bookingpress_settings.php:969
+#: core/classes/class.bookingpress_settings.php:968
 #: src/admin/Settings.php:218
 #@ bookingpress-appointment-booking
 msgid "Please enter start time"
 msgstr "Vă rugăm să introduceți ora de începere"
 
-#: core/classes/class.bookingpress_settings.php:976
+#: core/classes/class.bookingpress_settings.php:975
 #: src/admin/Settings.php:219
 #@ bookingpress-appointment-booking
 msgid "Please enter end time"
 msgstr "Vă rugăm să introduceți ora de încheiere"
 
-#: core/classes/class.bookingpress_settings.php:1023
+#: core/classes/class.bookingpress_settings.php:1022
 #: src/admin/Settings.php:137
 #@ bookingpress-appointment-booking
 msgid "Last 1 Day"
 msgstr "Ultima 1 zi"
 
-#: core/classes/class.bookingpress_settings.php:1027
+#: core/classes/class.bookingpress_settings.php:1026
 #: src/admin/Settings.php:138
 #@ bookingpress-appointment-booking
 msgid "Last 3 Days"
 msgstr "Ultimele 3 zile"
 
-#: core/classes/class.bookingpress_settings.php:1031
+#: core/classes/class.bookingpress_settings.php:1030
 #: src/admin/Settings.php:139
 #@ bookingpress-appointment-booking
 msgid "Last 1 Week"
 msgstr "Ultima 1 saptamana"
 
-#: core/classes/class.bookingpress_settings.php:1035
+#: core/classes/class.bookingpress_settings.php:1034
 #: src/admin/Settings.php:140
 #@ bookingpress-appointment-booking
 msgid "Last 2 Weeks"
 msgstr "Ultimele 2 saptamani"
 
-#: core/classes/class.bookingpress_settings.php:1039
+#: core/classes/class.bookingpress_settings.php:1038
 #: src/admin/Settings.php:141
 #@ bookingpress-appointment-booking
 msgid "Last Month"
 msgstr "Luna trecuta"
 
-#: core/classes/class.bookingpress_settings.php:1109
+#: core/classes/class.bookingpress_settings.php:1108
 #: src/api/SettingsRoutes.php:327
 #@ bookingpress-appointment-booking
 msgid "DaysOff deleted successfully"
 msgstr "DaysOff a fost șters cu succes"
 
-#: core/classes/class.bookingpress_settings.php:1188
+#: core/classes/class.bookingpress_settings.php:1187
 #: src/api/SettingsRoutes.php:312
 #@ bookingpress-appointment-booking
 msgid "DaysOff data retrieved successfully"
 msgstr "Datele DaysOff au fost preluate cu succes"
 
-#: core/classes/class.bookingpress_settings.php:1310
+#: core/classes/class.bookingpress_settings.php:1309
 #: src/api/SettingsRoutes.php:403
 #@ bookingpress-appointment-booking
 msgid "Holiday already added."
 msgstr "Vacanta a fost deja adaugata."
 
-#: core/classes/class.bookingpress_settings.php:1317
+#: core/classes/class.bookingpress_settings.php:1316
 #: src/api/SettingsRoutes.php:429
 #@ bookingpress-appointment-booking
 msgid "Holiday has been saved successfully."
 msgstr "Sărbătoarea a fost salvată cu succes."
 
-#: core/classes/class.bookingpress_settings.php:1319
+#: core/classes/class.bookingpress_settings.php:1318
 #: src/api/SettingsRoutes.php:358
 #@ bookingpress-appointment-booking
 msgid "Please fill Break Title"
 msgstr "Vă rugăm să completați Break Title"
 
-#: core/classes/class.bookingpress_settings.php:2404
+#: core/classes/class.bookingpress_settings.php:2403
 #@ bookingpress-appointment-booking
 msgid "Start time is not greater than End time"
 msgstr "Ora de început nu este mai mare decât ora de încheiere"
 
-#: core/classes/class.bookingpress_settings.php:2412
+#: core/classes/class.bookingpress_settings.php:2411
 #@ bookingpress-appointment-booking
 msgid "Start time & End time are not same"
 msgstr "Ora de început și ora de sfârșit nu sunt aceleași"
 
-#: core/classes/class.bookingpress_settings.php:2424
-#: core/classes/class.bookingpress_settings.php:2481
+#: core/classes/class.bookingpress_settings.php:2423
+#: core/classes/class.bookingpress_settings.php:2480
 #@ bookingpress-appointment-booking
 msgid "Please enter valid time for break"
 msgstr "Vă rugăm să introduceți un timp valabil pentru pauză"
 
-#: core/classes/class.bookingpress_settings.php:2434
-#: core/classes/class.bookingpress_settings.php:2443
+#: core/classes/class.bookingpress_settings.php:2433
+#: core/classes/class.bookingpress_settings.php:2442
 #@ bookingpress-appointment-booking
 msgid "Break time already added"
 msgstr "Timp de pauză deja adăugat"
 
-#: core/classes/class.bookingpress_settings.php:2878
+#: core/classes/class.bookingpress_settings.php:2877
 #: src/admin/Settings.php:341
 #@ bookingpress-appointment-booking
 msgid "Authorized redirect URI copied successfully"
 msgstr "URI de redirecționare autorizat a fost copiat cu succes"
 
-#: core/classes/class.bookingpress_settings.php:3160
+#: core/classes/class.bookingpress_settings.php:3159
 #@ bookingpress-appointment-booking
 msgid "Something went wrong while fetching settings..."
 msgstr "A apărut o eroare la preluarea setărilor..."
 
-#: core/classes/class.bookingpress_settings.php:3195
+#: core/classes/class.bookingpress_settings.php:3194
 #@ bookingpress-appointment-booking
 msgid "Settings has been fetched successfully"
 msgstr "Setările au fost preluate cu succes"
 
-#: core/classes/class.bookingpress_settings.php:3237
-#: core/classes/class.bookingpress_settings.php:3346
+#: core/classes/class.bookingpress_settings.php:3236
+#: core/classes/class.bookingpress_settings.php:3345
 #@ bookingpress-appointment-booking
 msgid "Something Went wrong while updating settings..."
 msgstr "Ceva a mers prost la actualizarea setărilor..."
 
-#: core/classes/class.bookingpress_settings.php:3307
-#: core/classes/class.bookingpress_settings.php:3434
+#: core/classes/class.bookingpress_settings.php:3306
+#: core/classes/class.bookingpress_settings.php:3433
 #@ bookingpress-appointment-booking
 msgid "Settings has been updated successfully."
 msgstr "Setările au fost actualizate cu succes."
 
-#: core/classes/class.bookingpress_settings.php:3475
+#: core/classes/class.bookingpress_settings.php:3474
 #@ bookingpress-appointment-booking
 msgid "Something went wrong."
 msgstr "Ceva n-a mers bine."
 
-#: core/classes/class.bookingpress_settings.php:3607
+#: core/classes/class.bookingpress_settings.php:3606
 #@ bookingpress-appointment-booking
 msgid "Workhours Data."
 msgstr "Date despre orele de lucru."
 
-#: core/classes/class.bookingpress_settings.php:3673
+#: core/classes/class.bookingpress_settings.php:3672
 #@ bookingpress-appointment-booking
 msgid "Holiday settings updated successfully."
 msgstr "Setările de sărbători au fost actualizate cu succes."
 
-#: core/classes/class.bookingpress_settings.php:3797
+#: core/classes/class.bookingpress_settings.php:3796
 #: src/api/SettingsRoutes.php:457
 #@ bookingpress-appointment-booking
 msgid "This currency is not supported by"
@@ -4051,7 +4051,7 @@ msgid "PayPal Configuration Error"
 msgstr "Eroare de configurare PayPal"
 
 #: core/classes/frontend/class.bookingpress_appointment_bookings.php:4517
-#: src/Vue3/Payments/Gateways/PayPalGateway.php:358
+#: src/Vue3/Payments/Gateways/PayPalGateway.php:361
 #: src/Vue3/Services/PaymentService.php:729
 #@ bookingpress-appointment-booking
 msgid "Please configure merchant email address"
@@ -4076,7 +4076,7 @@ msgstr "Vă rugăm să configurați Semnătura API PayPal"
 #: core/classes/frontend/class.bookingpress_appointment_bookings.php:547
 #: core/classes/frontend/class.bookingpress_appointment_bookings.php:4579
 #: src/Vue3/Payments/Contexts/BookingFormContext.php:365
-#: src/Vue3/Payments/Gateways/PayPalGateway.php:864
+#: src/Vue3/Payments/Gateways/PayPalGateway.php:1015
 #: src/Vue3/Services/PaymentService.php:351
 #: src/Vue3/Services/PaymentService.php:746
 #@ bookingpress-appointment-booking
@@ -4084,13 +4084,13 @@ msgid "Appointment Booking"
 msgstr "Rezervare programare"
 
 #: core/classes/frontend/class.bookingpress_appointment_bookings.php:5793
-#: src/frontend/BookingForm.php:997
+#: src/frontend/BookingForm.php:1006
 #@ bookingpress-appointment-booking
 msgid "is required"
 msgstr "este necesară"
 
 #: core/classes/frontend/class.bookingpress_appointment_bookings.php:6862
-#: src/frontend/BookingForm.php:1067
+#: src/frontend/BookingForm.php:1076
 #@ bookingpress-appointment-booking
 msgid "Please enter customer phone number"
 msgstr "Vă rugăm să introduceți numărul de telefon al clientului"
@@ -4241,7 +4241,7 @@ msgstr "Data de început"
 msgid "End date"
 msgstr "Data de încheiere"
 
-#: core/classes/class.bookingpress.php:8922
+#: core/classes/class.bookingpress.php:8949
 #: core/views/appointment/manage_appointment.php:39
 #: core/views/payment/manage_payment.php:22
 #: src/views/Appointments.php:50
@@ -4711,7 +4711,7 @@ msgstr "Forme"
 #: core/views/bookingpress_header.php:146
 #: core/views/customize/manage_form_field_customize.php:5
 #: core/views/customize/manage_form_field_customize.php:49
-#: src/admin/Customize.php:201
+#: src/admin/Customize.php:205
 #: src/views/Customize_field.php:14
 #: src/views/Customize_field.php:62
 #: src/views/components/Header.php:148
@@ -5795,7 +5795,7 @@ msgid "Upcoming Appointments"
 msgstr "Numiri viitoare"
 
 #: core/views/frontend/appointment_booking_form.php:1102
-#: src/frontend/BookingForm.php:486
+#: src/frontend/BookingForm.php:495
 #@ bookingpress-appointment-booking
 msgid "No categories and services added!"
 msgstr "Nu au adăugat categorii și servicii!"
@@ -5957,7 +5957,7 @@ msgid "Appointment"
 msgstr "Programare"
 
 #: core/views/payment/manage_payment.php:8
-#: src/admin/Payments.php:146
+#: src/admin/Payments.php:150
 #: src/views/Payments.php:17
 #@ bookingpress-appointment-booking
 msgid "Manage Payments"
@@ -6063,7 +6063,7 @@ msgid "Payer Email"
 msgstr "E-mailul plătitorului"
 
 #: core/views/services/manage_services.php:8
-#: src/admin/Services.php:173
+#: src/admin/Services.php:177
 #: src/views/Services.php:17
 #@ bookingpress-appointment-booking
 msgid "Manage Services"
@@ -6205,14 +6205,14 @@ msgid "Category:"
 msgstr "Categorie:"
 
 #: core/views/services/manage_services.php:493
-#: src/frontend/BookingForm.php:481
+#: src/frontend/BookingForm.php:490
 #: src/views/Services.php:478
 #@ bookingpress-appointment-booking
 msgid "Duration:"
 msgstr "Durată:"
 
 #: core/views/services/manage_services.php:511
-#: src/frontend/BookingForm.php:482
+#: src/frontend/BookingForm.php:491
 #: src/views/Services.php:496
 #@ bookingpress-appointment-booking
 msgid "Price:"
@@ -7834,19 +7834,19 @@ msgstr "Ora începerii serii"
 msgid "Night Start Time"
 msgstr "Ora de începere a nopții"
 
-#: core/classes/class.bookingpress_settings.php:790
+#: core/classes/class.bookingpress_settings.php:789
 #: src/admin/Settings.php:190
 #@ bookingpress-appointment-booking
 msgid "Please enter client ID"
 msgstr "Vă rugăm să introduceți ID-ul clientului"
 
-#: core/classes/class.bookingpress_settings.php:797
+#: core/classes/class.bookingpress_settings.php:796
 #: src/admin/Settings.php:191
 #@ bookingpress-appointment-booking
 msgid "Please enter client secret"
 msgstr "Vă rugăm să introduceți secretul clientului"
 
-#: core/classes/class.bookingpress_settings.php:1399
+#: core/classes/class.bookingpress_settings.php:1398
 #@ bookingpress-appointment-booking
 msgid " Test BookingPress WordPress default mail"
 msgstr "Testați e-mailul implicit BookingPress WordPress"
@@ -7858,14 +7858,14 @@ msgstr "Ne pare rău, plata nu a reușit cu Paypal."
 
 #: core/classes/frontend/class.bookingpress_appointment_bookings.php:331
 #: core/classes/frontend/class.bookingpress_appointment_bookings.php:437
-#: src/Vue3/Payments/Gateways/PayPalGateway.php:272
+#: src/Vue3/Payments/Gateways/PayPalGateway.php:275
 #@ bookingpress-appointment-booking
 msgid "Please configure PayPal Client ID"
 msgstr "Vă rugăm să configurați ID-ul clientului PayPal"
 
 #: core/classes/frontend/class.bookingpress_appointment_bookings.php:342
 #: core/classes/frontend/class.bookingpress_appointment_bookings.php:448
-#: src/Vue3/Payments/Gateways/PayPalGateway.php:275
+#: src/Vue3/Payments/Gateways/PayPalGateway.php:278
 #@ bookingpress-appointment-booking
 msgid "Please Configure PayPal Client Secret"
 msgstr "Vă rugăm să configurați secretul clientului PayPal"
@@ -7932,61 +7932,61 @@ msgstr "Se recomandă să utilizați metoda Pop-up, mai degrabă decât metoda m
 msgid "Auto login user after successful booking"
 msgstr "Auto login uźitori palal jekh laćhi rezervàcia"
 
-#: core/classes/class.bookingpress.php:8279
+#: core/classes/class.bookingpress.php:8306
 #, php-format
 #@ bookingpress-appointment-booking
 msgid "Dear %1$s %2$s,%3$sYou have successfully scheduled appointment.%3$sThank you for choosing us,%3$s%4$s"
 msgstr "Dragă %1$s %2$s,%3$s Ați programat cu succes o întâlnire.%3$sVă mulțumim că ne-ați ales,%3$s%4$s"
 
-#: core/classes/class.bookingpress.php:8280
+#: core/classes/class.bookingpress.php:8307
 #, php-format
 #@ bookingpress-appointment-booking
 msgid "Dear %1$s %2$s,%3$sThe %4$s appointment is scheduled and it is waiting for a confirmation.%3$sThank you for choosing us,%3$s%5$s"
 msgstr "Dragă %1$s, %2$s,%3$s, întâlnirea %4$s este programată și așteaptă o confirmare.%3$sVă mulțumim că ne-ați ales,%3$s%5$s"
 
-#: core/classes/class.bookingpress.php:8281
+#: core/classes/class.bookingpress.php:8308
 #, php-format
 #@ bookingpress-appointment-booking
 msgid "Dear %1$s %2$s,%3$sThe %4$s appointment, has been rejected.%3$sThank you for choosing us,%3$s%5$s"
 msgstr "Stimate %1$s %2$s, %3$sT %4$s numirea, a fost respinsă.%3$sVă mulțumim că ne-ați ales,%3$s%5$s"
 
-#: core/classes/class.bookingpress.php:8282
+#: core/classes/class.bookingpress.php:8309
 #, php-format
 #@ bookingpress-appointment-booking
 msgid "Dear %1$s %2$s,%3$sThe %4$s appointment, has been canceled.%3$sThank you for choosing us,%3$s%5$s"
 msgstr "Dragă %1$s %2$s, %3$sT %4$s întâlnirea, a fost anulată.%3$sVă mulțumim că ne-ați ales,%3$s%5$s"
 
-#: core/classes/class.bookingpress.php:8283
+#: core/classes/class.bookingpress.php:8310
 #, php-format
 #@ bookingpress-appointment-booking
 msgid "Hi%1$sPlease book your appointment with following URL: %1$s%2$s%1$sThanks,%1$s%3$s"
 msgstr "Bună%1$sVă rugăm să rezervați o întâlnire la următoarea adresă URL: %1$s%2$s%1$sMulțumesc,%1$s%3$s"
 
-#: core/classes/class.bookingpress.php:8308
+#: core/classes/class.bookingpress.php:8335
 #, php-format
 #@ bookingpress-appointment-booking
 msgid "Hi administrator,%1$sYou have one confirmed %2$s appointment. The appointment is added to your schedule.%1$sThank you,%1$s%3$s"
 msgstr "Bună administrator,%1$sAveți o întâlnire confirmată la %2$s. Întâlnirea este adăugată la programul dvs.%1$sMulțumesc,%1$s%3$s"
 
-#: core/classes/class.bookingpress.php:8309
+#: core/classes/class.bookingpress.php:8336
 #, php-format
 #@ bookingpress-appointment-booking
 msgid "Hi administrator,%1$sYou have new appointment in %2$s. The appointment is waiting for a confirmation.%1$sThank you,%1$s%3$s"
 msgstr "Bună administrator,%1$sAveți o nouă întâlnire în %2$s. Întâlnirea așteaptă o confirmare.%1$sMulțumesc,%1$s%3$s"
 
-#: core/classes/class.bookingpress.php:8310
+#: core/classes/class.bookingpress.php:8337
 #, php-format
 #@ bookingpress-appointment-booking
 msgid "Hi administrator,%1$sYour %2$s appointment, has been rejected.%1$sThank you,%1$s%3$s"
 msgstr "Bună administrator, numirea %1$sAnul %2$s a fost respinsă.%1$sMulțumesc,%1$s%3$s"
 
-#: core/classes/class.bookingpress.php:8311
+#: core/classes/class.bookingpress.php:8338
 #, php-format
 #@ bookingpress-appointment-booking
 msgid "Hi administrator,%1$sYour %2$s appointment, has been canceled.%1$sThank you,%1$s%3$s"
 msgstr "Hi administrator,%1$sYour %2$s appointment, has been canceled.%1$sThank you,%1$s%3$s"
 
-#: core/classes/class.bookingpress.php:8312
+#: core/classes/class.bookingpress.php:8339
 #, php-format
 #@ bookingpress-appointment-booking
 msgid "Hi administrator,%1$sFollowing appointment URL is shared with customer. %1$s%2$s%1$sThank you,%1$s%3$s"
@@ -8435,7 +8435,7 @@ msgstr "Promoție de ziua de naștere"
 msgid "AffiliatePress Successfully installed."
 msgstr "AffiliatePress instalat cu succes."
 
-#: core/classes/class.bookingpress_customize.php:1068
+#: core/classes/class.bookingpress_customize.php:1095
 #@ bookingpress-appointment-booking
 msgid "You can not set the \"Date & Time\" step as the first step in the process."
 msgstr "Nu puteți seta pasul „Data și ora” ca prim pas în proces."
@@ -8497,22 +8497,22 @@ msgstr "Fie programarea a fost ștearsă, fie nu a fost găsită."
 msgid "Either service already deletd or service id not found."
 msgstr "Alt serviciu a fost deja șters sau ID-ul serviciului nu a fost găsit."
 
-#: core/classes/class.bookingpress-core.php:429
+#: core/classes/class.bookingpress-core.php:431
 #@ bookingpress-appointment-booking
 msgid "This function can only be called via REST API."
 msgstr "Această funcție poate fi apelată doar prin API-ul REST."
 
-#: core/classes/class.bookingpress-core.php:440
+#: core/classes/class.bookingpress-core.php:442
 #@ bookingpress-appointment-booking
 msgid "Missing or invalid Authorization header."
 msgstr "Antet de autorizare lipsește sau este invalid."
 
-#: core/classes/class.bookingpress-core.php:452
+#: core/classes/class.bookingpress-core.php:454
 #@ bookingpress-appointment-booking
 msgid "Unauthorized. Invalid API key."
 msgstr "Neautorizat. Cheie API invalidă."
 
-#: core/classes/class.bookingpress-core.php:463
+#: core/classes/class.bookingpress-core.php:465
 #@ bookingpress-appointment-booking
 msgid "Unauthorized. API key has been expired. Please generate the new API key and try again."
 msgstr "Neautorizat. Cheia API a expirat. Vă rugăm să generați noua cheie API și să încercați din nou."
@@ -8627,12 +8627,12 @@ msgstr "Câmpuri card"
 msgid "reorder"
 msgstr "reordonează"
 
-#: core/classes/class.bookingpress_customize.php:1045
+#: core/classes/class.bookingpress_customize.php:1072
 #@ bookingpress-appointment-booking
 msgid "Date & Time cannot come immediately after Basic Details when it is the first step."
 msgstr "Data și Ora nu pot veni imediat după Detalii de bază atunci când este primul pas."
 
-#: core/classes/class.bookingpress_customize.php:1057
+#: core/classes/class.bookingpress_customize.php:1084
 #@ bookingpress-appointment-booking
 msgid "Cart must be the last step, or placed just before Basic Details when Basic Details is the last step."
 msgstr "Cosul trebuie să fie ultimul pas sau plasat imediat înainte de Detalii de bază atunci când Detalii de bază este ultimul pas."
@@ -8662,45 +8662,45 @@ msgid "Appointment already booked for this slot."
 msgstr "Programarea este deja rezervată pentru acest interval orar."
 
 #: src/api/DashboardRoutes.php:54
-#: src/api/DashboardRoutes.php:222
-#: src/api/DashboardRoutes.php:405
-#: src/api/DashboardRoutes.php:470
+#: src/api/DashboardRoutes.php:236
+#: src/api/DashboardRoutes.php:419
+#: src/api/DashboardRoutes.php:484
 #@ bookingpress-appointment-booking
 msgid "Invalid nonce"
 msgstr "Nonce invalid"
 
-#: src/frontend/BookingForm.php:485
+#: src/frontend/BookingForm.php:494
 #@ bookingpress-appointment-booking
 msgid "No services available."
 msgstr "Nu există servicii disponibile."
 
-#: src/frontend/BookingForm.php:490
-#: src/frontend/BookingForm.php:1215
+#: src/frontend/BookingForm.php:499
+#: src/frontend/BookingForm.php:1224
 #@ bookingpress-appointment-booking
 msgid "Your Details"
 msgstr "Detalii despre dvs."
 
-#: src/frontend/BookingForm.php:492
+#: src/frontend/BookingForm.php:501
 #@ bookingpress-appointment-booking
 msgid "Available Time Slots"
 msgstr "Intervale orare disponibile"
 
-#: src/frontend/BookingForm.php:498
+#: src/frontend/BookingForm.php:507
 #@ bookingpress-appointment-booking
 msgid "No time slots available for the selected date."
 msgstr "Nu există intervale orare disponibile pentru data selectată."
 
-#: src/frontend/BookingForm.php:499
+#: src/frontend/BookingForm.php:508
 #@ bookingpress-appointment-booking
 msgid "Select Date"
 msgstr "Selectați Data"
 
-#: src/frontend/BookingForm.php:513
+#: src/frontend/BookingForm.php:522
 #@ bookingpress-appointment-booking
 msgid "No payment method is available for this booking."
 msgstr "Nu există nicio metodă de plată disponibilă pentru această programare."
 
-#: src/frontend/BookingForm.php:514
+#: src/frontend/BookingForm.php:523
 #@ bookingpress-appointment-booking
 msgid "Please select a payment method."
 msgstr "Vă rugăm să selectați o metodă de plată."
@@ -8717,7 +8717,7 @@ msgid "Summer Sale 💐"
 msgstr "Vânzare de vară 💐"
 
 #: core/classes/class.bookingpress_customers.php:1102
-#: src/api/CustomerRoutes.php:227
+#: src/api/CustomerRoutes.php:228
 #@ bookingpress-appointment-booking
 msgid "Avatar removed successfully."
 msgstr "Avatar eliminat cu succes."
@@ -8837,13 +8837,13 @@ msgstr "Doar %d din %d programări au fost șterse cu succes"
 msgid "No appointment was deleted"
 msgstr "Nicio programare nu a fost ștearsă"
 
-#: src/api/CustomerRoutes.php:199
+#: src/api/CustomerRoutes.php:200
 #: src/api/ServicesRoutes.php:587
 #@ bookingpress-appointment-booking
 msgid "Avatar uploaded successfully"
 msgstr "Avatar încărcat cu succes"
 
-#: src/api/CustomerRoutes.php:234
+#: src/api/CustomerRoutes.php:235
 #@ bookingpress-appointment-booking
 msgid "No file provided."
 msgstr "Niciun fișier furnizat."
@@ -8920,54 +8920,55 @@ msgid "That payment method is not available. Please choose another."
 msgstr "Acea metodă de plată nu este disponibilă. Vă rugăm să alegeți alta."
 
 #. translators: %s: ISO currency code.
-#: src/Vue3/Payments/Gateways/PayPalGateway.php:231
+#: src/Vue3/Payments/Gateways/PayPalGateway.php:234
 #, php-format
 #@ bookingpress-appointment-booking
 msgid "PayPal does not support payments in %s. Please choose another payment method, or change the store currency."
 msgstr "PayPal nu acceptă plăți în %s. Vă rugăm să alegeți o altă metodă de plată sau să schimbați moneda magazinului."
 
-#: src/Vue3/Payments/Gateways/PayPalGateway.php:456
+#: src/Vue3/Payments/Gateways/PayPalGateway.php:459
 #@ bookingpress-appointment-booking
 msgid "Missing PayPal order id."
 msgstr "Lipsește ID-ul comenzii PayPal."
 
-#: src/Vue3/Payments/Gateways/PayPalGateway.php:461
+#: src/Vue3/Payments/Gateways/PayPalGateway.php:464
 #@ bookingpress-appointment-booking
 msgid "Could not validate PayPal order."
 msgstr "Nu s-a putut valida comanda PayPal."
 
 #. translators: %s: PayPal order status.
-#: src/Vue3/Payments/Gateways/PayPalGateway.php:469
+#: src/Vue3/Payments/Gateways/PayPalGateway.php:478
 #, php-format
 #@ bookingpress-appointment-booking
 msgid "Sorry, payment is not successed with the paypal. (status: %s)"
 msgstr "Ne pare rău, plata nu a reușit cu PayPal. (stare: %s)"
 
 #. translators: 1: currency code, 2: payable amount.
-#: src/Vue3/Payments/Gateways/PayPalGateway.php:644
+#: src/Vue3/Payments/Gateways/PayPalGateway.php:666
 #, php-format
 #@ bookingpress-appointment-booking
 msgid "PayPal does not accept fractional amounts in %1$s, so %2$s cannot be charged. Use whole-number prices for this currency, or choose another payment method."
 msgstr "PayPal nu acceptă sume fracționate în %1$s, astfel %2$s nu poate fi taxat. Folosiți prețuri întregi pentru această monedă sau alegeți o altă metodă de plată."
 
 #. translators: 1: payable amount, 2: currency code, 3: decimal places PayPal allows.
-#: src/Vue3/Payments/Gateways/PayPalGateway.php:654
+#: src/Vue3/Payments/Gateways/PayPalGateway.php:676
 #, php-format
 #@ bookingpress-appointment-booking
 msgid "The payable amount %1$s cannot be charged in %2$s, which PayPal bills to %3$d decimal places. Adjust the price or the \"Number of decimals\" payment setting so the total is exact."
 msgstr "Suma de plată %1$s nu poate fi facturată în %2$s, monedă pentru care PayPal aplică o precizie de %3$d zecimale. Ajustează prețul sau setarea de plată „Număr de zecimale”, astfel încât suma totală să fie exactă."
 
-#: src/Vue3/Payments/Gateways/PayPalGateway.php:706
+#: src/Vue3/Payments/Gateways/PayPalGateway.php:751
+#: src/Vue3/Payments/Gateways/PayPalGateway.php:785
 #@ bookingpress-appointment-booking
 msgid "PayPal credentials are not configured."
 msgstr "Credențialele PayPal nu sunt configurate."
 
-#: src/Vue3/Payments/Gateways/PayPalGateway.php:767
+#: src/Vue3/Payments/Gateways/PayPalGateway.php:849
 #@ bookingpress-appointment-booking
 msgid "PayPal authentication failed."
 msgstr "Autentificarea PayPal a eșuat."
 
-#: src/Vue3/Payments/Gateways/PayPalGateway.php:820
+#: src/Vue3/Payments/Gateways/PayPalGateway.php:971
 #@ bookingpress-appointment-booking
 msgid "Failed to create PayPal order"
 msgstr "Crearea comenzii PayPal a eșuat"
@@ -8977,7 +8978,7 @@ msgstr "Crearea comenzii PayPal a eșuat"
 msgid "Failed to process save request"
 msgstr "Procesarea cererii de salvare a eșuat"
 
-#: src/admin/Wizard.php:108
+#: src/admin/Wizard.php:112
 #@ bookingpress-appointment-booking
 msgid "Setup Wizard"
 msgstr "Asistent de configurare"
@@ -9291,6 +9292,6 @@ msgstr "Nu există date disponibile pentru serviciul selectat."
 #. translators: plugin header field 'Version'
 #: bookingpress-appointment-booking.php:0
 #@ bookingpress-appointment-booking
-msgid "1.7.1"
-msgstr "1.7.1"
+msgid "1.7.2"
+msgstr "1.7.2"
 

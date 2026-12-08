@@ -1434,7 +1434,7 @@ body:not(.__bpa-is-staff-customize-view-active) #bpa-staff-panel-header {
     height: 18px !important;
     width: 18px !important;
     border-radius: var(--bpa-radius-6px) !important;
-    margin-right: 0;
+    /* margin-right: 0; */
     
 }
 .bpa-export-item .bpa-form-label .bp-checkbox,

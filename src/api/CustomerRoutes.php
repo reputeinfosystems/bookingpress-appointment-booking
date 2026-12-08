@@ -129,6 +129,7 @@ class CustomerRoutes extends Base {
 
         $_REQUEST['avatar_name'] = isset($customer_data['avatar_name'])? $customer_data['avatar_name']: "";
         $_REQUEST['avatar_url'] = isset($customer_data['avatar_url'])? $customer_data['avatar_url']: "";
+        $_REQUEST['note'] = isset($customer_data['note']) ? $customer_data['note'] : "";
         $_REQUEST['update_id'] = isset($customer_data['update_id'])? $customer_data['update_id']: 0;
 
         global $bookingpress_customers;

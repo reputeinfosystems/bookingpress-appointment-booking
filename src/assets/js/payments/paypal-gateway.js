@@ -237,184 +237,319 @@ import './host-registry.js';
     host.fail('Unexpected payment response.');
   }
 
-  // --- Popup mode (PayPal draws the action control) ------------------------
+  var sdkPromise = null;
 
-  function renderButtons(host, node) {
+  function getSdkInstance(host) {
+    if (sdkPromise) return sdkPromise;
+
+    if (typeof window.paypal === 'undefined' || !window.paypal || typeof window.paypal.createInstance !== 'function') {
+      return Promise.reject(new Error('PayPal v6 JS SDK not loaded'));
+    }
+
+    var cfg = config(host) || {};
+    var clientToken = (cfg.client && cfg.client.client_token) || cfg.client_token || '';
+
+    if (!clientToken) {
+      return Promise.reject(new Error('PayPal Client Token missing in gateway config'));
+    }
+
+    sdkPromise = window.paypal.createInstance({
+      clientToken: clientToken,
+      components: ['paypal-payments'],
+    });
+
+    return sdkPromise;
+  }
+
+  async function renderV6Buttons(host, node) {
     var s = store(host);
 
-    if (typeof window.paypal === 'undefined' || !window.paypal || typeof window.paypal.Buttons !== 'function') {
-      // eslint-disable-next-line no-console
-      console.warn('[bp-v3][paypal] PayPal JS SDK not loaded');
-      return;
-    }
-    if (!node || !node.isConnected) return;
-
-    // Wipe any previous render before re-mounting — re-entrant safe.
+    if (!node || !node.isConnected) return false;
     node.innerHTML = '';
 
     try {
-      window.paypal.Buttons({
-        createOrder: async function () {
-          host.clearError();
+      var sdkInstance = await getSdkInstance(host);
 
-          // Every abort below reports its OWN reason and then returns a falsy
-          // order id. The SDK reacts to that by rejecting with a generic
-          // "Expected an order id to be passed" and routing it to `onError`,
-          // which would overwrite the real message — so the customer saw the
-          // SDK's complaint instead of "Server total 405 does not match client
-          // 487.5", and every staging failure looked identical.
-          //
-          // This flag tells `onError` that the failure is already on screen.
-          s.handledError = false;
+      var eligibility = await sdkInstance.findEligibleMethods();
+      if (!eligibility || typeof eligibility.isEligible !== 'function' || !eligibility.isEligible('paypal')) {
+        // eslint-disable-next-line no-console
+        console.warn('[bp-v3][paypal] PayPal v6 not eligible, falling back');
+        return false;
+      }
 
-          // The host owns the payload. Asking it rather than rebuilding the
-          // form data here is what lets this module serve Complete Payment,
-          // Gift Card and Package without knowing any of their state shapes.
-          if (typeof host.submitPayload !== 'function') {
-            host.fail('This page cannot start a PayPal payment. Please update BookingPress.');
-            s.handledError = true;
-            return 0;
+      if (!node.isConnected) return false;
+
+      async function createOrder() {
+        host.clearError();
+        s.handledError = false;
+
+        if (typeof host.submitPayload !== 'function') {
+          host.fail('This page cannot start a PayPal payment. Please update BookingPress.');
+          s.handledError = true;
+          throw new Error('Missing submitPayload');
+        }
+
+        var built = host.submitPayload() || {};
+        if (built.cancelled) {
+          if (!built.silent) host.fail('Submission was cancelled by an add-on.');
+          s.handledError = true;
+          throw new Error('Cancelled by add-on');
+        }
+
+        var prep = await paymentPost(host, 'prepare', {
+          context: host.contextId,
+          gateway: GATEWAY_ID,
+          payload: built.payload || {},
+        });
+
+        if (!prep.ok || !prep.data || !prep.data.prepare) {
+          host.fail((prep.error && prep.error.message) || 'Failed to create PayPal order');
+          s.handledError = true;
+          throw new Error('Prepare failed');
+        }
+
+        var kind = prep.data.prepare.kind || '';
+        var data = prep.data.prepare.data || {};
+
+        if (kind === 'settled') {
+          host.finish(prep.data.envelope || {});
+          s.handledError = true;
+          throw new Error('Already settled');
+        }
+
+        if (kind !== 'client_action' || !data.order_id) {
+          host.fail('Unexpected payment response.');
+          s.handledError = true;
+          throw new Error('Invalid order response');
+        }
+
+        s.reference = (prep.data.reference && prep.data.reference.reference) || '';
+        s.token = prep.data.token || '';
+
+        return { orderId: data.order_id };
+      }
+
+      var session = await sdkInstance.createPayPalOneTimePaymentSession({
+        onApprove: async function (data) {
+          host.setBusy(true);
+          try {
+            var orderId = (data && (data.orderId || data.orderID)) || '';
+            var finalRes = await paymentPost(host, 'confirm', {
+              context: host.contextId,
+              gateway: GATEWAY_ID,
+              reference: s.reference,
+              token: s.token,
+              gateway_payload: {
+                bookingpress_payment_res: data,
+                paypal_order_id: orderId,
+              },
+            });
+
+            if (!finalRes.ok || !finalRes.data) {
+              host.fail(
+                (finalRes.error && finalRes.error.message)
+                || 'Payment could not be confirmed. Please contact the site owner.'
+              );
+              return;
+            }
+
+            host.finish(finalRes.data);
+          } catch (e) {
+            host.fail((e && e.message) || 'Payment failed.');
           }
-
-          var built = host.submitPayload() || {};
-          if (built.cancelled) {
-            // An add-on refused the submission. A silent cancel means some
-            // OTHER gateway is taking over, which should be impossible while
-            // PayPal is the selected method — so say nothing in that case and
-            // simply abort rather than contradicting it on screen.
-            if (!built.silent) host.fail('Submission was cancelled by an add-on.');
-            s.handledError = true;
-            return 0;
-          }
-
-          var prep = await paymentPost(host, 'prepare', {
-            context: host.contextId,
-            gateway: GATEWAY_ID,
-            payload: built.payload || {},
-          });
-
-          if (!prep.ok || !prep.data || !prep.data.prepare) {
-            host.fail((prep.error && prep.error.message) || 'Failed to create PayPal order');
-            // Returning a falsy order id makes the SDK abort without opening
-            // its window, which is what we want after a staging failure.
-            s.handledError = true;
-            return 0;
-          }
-
-          var kind = prep.data.prepare.kind || '';
-          var data = prep.data.prepare.data || {};
-
-          // Zero payable reached the button anyway. Finalise inline and abort
-          // the PayPal flow rather than trying to charge nothing.
-          if (kind === 'settled') {
-            host.finish(prep.data.envelope || {});
-            s.handledError = true;
-            return 0;
-          }
-
-          if (kind !== 'client_action' || !data.order_id) {
-            host.fail('Unexpected payment response.');
-            s.handledError = true;
-            return 0;
-          }
-
-          // Kept for the confirm leg. The context's single-use token binds the
-          // capture to THIS staged purchase.
-          s.reference = (prep.data.reference && prep.data.reference.reference) || '';
-          s.token = prep.data.token || '';
-
-          return data.order_id;
         },
 
         onCancel: function () {
-          // Legacy parity: a popup cancel is a soft no-op. The staged entry
-          // stays `pending_payment` and the customer can retry; we surface a
-          // hint so the silence is not confusing.
           host.fail('PayPal payment was cancelled. You can retry below.');
         },
 
         onError: function (err) {
           // eslint-disable-next-line no-console
           console.warn('[bp-v3][paypal] SDK error', err);
-
-          // We aborted deliberately and already showed the real reason. The SDK
-          // follows a falsy order id with its own "Expected an order id to be
-          // passed", and reporting that would replace a precise server message
-          // with a meaningless one — the difference between "Server total 405
-          // does not match client 487.5" and an error nobody can act on.
           if (s.handledError) {
             s.handledError = false;
             return;
           }
-
           host.fail((err && err.message) || 'PayPal payment failed.');
         },
+      });
 
-        onApprove: function (data, actions) {
-          return actions.order.capture().then(async function (orderData) {
-            host.setBusy(true);
-            try {
-              // The server re-fetches the order from PayPal and reads the
-              // correlation key off `purchase_units[0].reference_id`, so what
-              // is sent here LOCATES the order and never describes it.
-              //
-              // The key names are the gateway's, not ours:
-              // `PayPalGateway::order_id_from_payload()` looks for
-              // `bookingpress_payment_res` (the capture body) and falls back to
-              // `paypal_order_id`. Both are sent — `data.orderID` comes
-              // straight from the SDK and survives a capture body that arrives
-              // in an unexpected shape.
-              var finalRes = await paymentPost(host, 'confirm', {
-                context: host.contextId,
-                gateway: GATEWAY_ID,
-                reference: s.reference,
-                token: s.token,
-                gateway_payload: {
-                  bookingpress_payment_res: orderData,
-                  paypal_order_id: (data && data.orderID) || '',
-                },
-              });
+      var btn = document.createElement('paypal-button');
+      btn.setAttribute('type', 'pay');
 
-              if (!finalRes.ok || !finalRes.data) {
-                host.fail(
-                  (finalRes.error && finalRes.error.message)
-                  || 'Payment could not be confirmed. Please contact the site owner.'
-                );
-                return;
-              }
+      btn.addEventListener('click', async function () {
+        try {
+          await session.start({ presentationMode: 'auto' }, createOrder());
+        } catch (err) {
+          if (!s.handledError) {
+            // eslint-disable-next-line no-console
+            console.warn('[bp-v3][paypal] session.start error:', err);
+          }
+        }
+      });
 
-              host.finish(finalRes.data);
-            } catch (e) {
-              host.fail((e && e.message) || 'Payment failed.');
-            }
-          });
-        },
-
-        style: { layout: 'vertical', color: 'gold', shape: 'pill', label: 'paypal', fundingicons: false },
-      }).render(node);
-
+      node.appendChild(btn);
       s.rendered = true;
+      return true;
     } catch (e) {
-      // SDK threw during init — leave the node empty so the customer can
-      // re-select to retry. Deliberately NO hand-rolled fallback button: one
-      // carrying the `summery-book-appointment-btn` class used to stay in the
-      // DOM and shadow the SDK render.
       // eslint-disable-next-line no-console
-      console.warn('[bp-v3][paypal] paypal.Buttons render threw:', e);
+      console.warn('[bp-v3][paypal] v6 SDK render threw:', e);
+      node.innerHTML = '';
       s.rendered = false;
+      return false;
     }
   }
 
+  /**
+   * Render legacy PayPal JS SDK v5 Smart Buttons with client-side capture.
+   */
+  function renderV5Buttons(host, node) {
+    var s = store(host);
+
+    if (!node || !node.isConnected) return;
+    if (typeof window.paypal === 'undefined' || !window.paypal || typeof window.paypal.Buttons !== 'function') {
+      return;
+    }
+
+    node.innerHTML = '';
+
+    var buttons;
+    try {
+      buttons = window.paypal.Buttons({
+        style: {
+          layout: 'vertical',
+          color: 'gold',
+          shape: 'pill',
+          label: 'paypal',
+        },
+
+        createOrder: function () {
+          host.clearError();
+          s.handledError = false;
+
+          if (typeof host.submitPayload !== 'function') {
+            host.fail('This page cannot start a PayPal payment. Please update BookingPress.');
+            s.handledError = true;
+            return Promise.reject(new Error('Missing submitPayload'));
+          }
+
+          var built = host.submitPayload() || {};
+          if (built.cancelled) {
+            if (!built.silent) host.fail('Submission was cancelled by an add-on.');
+            s.handledError = true;
+            return Promise.reject(new Error('Cancelled by add-on'));
+          }
+
+          return paymentPost(host, 'prepare', {
+            context: host.contextId,
+            gateway: GATEWAY_ID,
+            payload: built.payload || {},
+          }).then(function (prep) {
+            if (!prep.ok || !prep.data || !prep.data.prepare) {
+              host.fail((prep.error && prep.error.message) || 'Failed to create PayPal order');
+              s.handledError = true;
+              return Promise.reject(new Error('Prepare failed'));
+            }
+            var kind = prep.data.prepare.kind || '';
+            var data = prep.data.prepare.data || {};
+
+            if (kind === 'settled') {
+              host.finish(prep.data.envelope || {});
+              s.handledError = true;
+              return Promise.reject(new Error('Already settled'));
+            }
+            if (kind !== 'client_action' || !data.order_id) {
+              host.fail('Unexpected payment response.');
+              s.handledError = true;
+              return Promise.reject(new Error('Invalid order response'));
+            }
+
+            s.reference = (prep.data.reference && prep.data.reference.reference) || '';
+            s.token = prep.data.token || '';
+            return data.order_id;
+          });
+        },
+
+        onApprove: function (data, actions) {
+          host.setBusy(true);
+          return actions.order.capture().then(function (details) {
+            return paymentPost(host, 'confirm', {
+              context: host.contextId,
+              gateway: GATEWAY_ID,
+              reference: s.reference,
+              token: s.token,
+              gateway_payload: {
+                bookingpress_payment_res: details,
+                paypal_order_id: (details && details.id) || (data && data.orderID) || '',
+              },
+            });
+          }).then(function (finalRes) {
+            if (!finalRes.ok || !finalRes.data) {
+              host.fail(
+                (finalRes.error && finalRes.error.message)
+                || 'Payment could not be confirmed. Please contact the site owner.'
+              );
+              return;
+            }
+            host.finish(finalRes.data);
+          }).catch(function (e) {
+            host.fail((e && e.message) || 'Payment failed.');
+          });
+        },
+
+        onCancel: function () {
+          host.fail('PayPal payment was cancelled. You can retry below.');
+        },
+
+        onError: function (err) {
+          // eslint-disable-next-line no-console
+          console.warn('[bp-v3][paypal] SDK error', err);
+          if (s.handledError) {
+            s.handledError = false;
+            return;
+          }
+          host.fail((err && err.message) || 'PayPal payment failed.');
+        },
+      });
+    } catch (e) {
+      // eslint-disable-next-line no-console
+      console.warn('[bp-v3][paypal] v5 SDK render threw:', e);
+      return;
+    }
+
+    if (buttons && typeof buttons.isEligible === 'function' && !buttons.isEligible()) {
+      return;
+    }
+
+    s.rendered = true;
+    buttons.render(node).catch(function (err) {
+      // eslint-disable-next-line no-console
+      console.warn('[bp-v3][paypal] v5 button render rejected:', err);
+      s.rendered = false;
+    });
+  }
+
+  /**
+   * Route to PayPal Web SDK v6 when enabled, or seamlessly fall back to v5.
+   */
+  async function renderButtons(host, node) {
+    var cfg = config(host) || {};
+    var sdkVersion = (cfg.client && cfg.client.sdk_version) || cfg.sdk_version || 'v5';
+
+    if (sdkVersion === 'v6' && window.paypal && typeof window.paypal.createInstance === 'function') {
+      var ok = await renderV6Buttons(host, node);
+      if (ok) return;
+    }
+
+    renderV5Buttons(host, node);
+  }
+  
   /** Claim the host's action control and draw the Smart Buttons into it. */
-  function takeAction(host) {
+/*   function takeAction(host) {
     var s = store(host);
     if (s.releaseAction) return; // already held
 
     if (typeof host.mountAction !== 'function') {
-      // An older host that cannot surrender its button. Popup mode needs one,
-      // so say so rather than leaving a page whose Book button silently does
-      // the wrong thing.
-      // eslint-disable-next-line no-console
       console.warn('[bp-v3][paypal] host does not support mountAction — PayPal popup unavailable on this page');
       return;
     }
@@ -425,7 +560,73 @@ import './host-registry.js';
       renderButtons(host, node);
     });
   }
+ */
 
+  function takeAction(host) {
+    var s = store(host);
+    if (s.releaseAction || s.takingAction) return;
+
+    if (typeof host.mountAction !== 'function') {
+      console.warn('[bp-v3][paypal] host does not support mountAction — PayPal popup unavailable on this page');
+      return;
+    }
+
+    var cfg = config(host) || {};
+    var sdkVersion = (cfg.client && cfg.client.sdk_version) || cfg.sdk_version || 'v5';
+
+    if (sdkVersion !== 'v6') {
+      s.releaseAction = host.mountAction(function (node) {
+        s.node = node;
+        s.rendered = false;
+        renderV5Buttons(host, node);
+      });
+      return;
+    }
+
+    var reqId = (s.actionReqId = (s.actionReqId || 0) + 1);
+    s.takingAction = true;
+    host.setBusy(true);
+
+    getSdkInstance(host)
+      .then(function (sdk) { return sdk.findEligibleMethods(); })
+      .then(function (el) {
+        if (!s.takingAction || reqId !== s.actionReqId) return;
+        s.takingAction = false;
+        host.setBusy(false);
+
+        var okV6 = el && typeof el.isEligible === 'function' && el.isEligible('paypal');
+        if (!okV6 && (!window.paypal || typeof window.paypal.Buttons !== 'function')) {
+          host.fail('PayPal is currently unavailable. Please choose another payment method.');
+          return;
+        }
+
+        s.releaseAction = host.mountAction(function (node) {
+          s.node = node;
+          s.rendered = false;
+          if (okV6) {
+            renderV6Buttons(host, node);
+          } else {
+            renderV5Buttons(host, node);
+          }
+        });
+      })
+      .catch(function () {
+        if (!s.takingAction || reqId !== s.actionReqId) return;
+        s.takingAction = false;
+        host.setBusy(false);
+
+        if (!window.paypal || typeof window.paypal.Buttons !== 'function') {
+          host.fail('PayPal button could not be loaded. Please refresh or choose another payment method.');
+          return;
+        }
+
+        s.releaseAction = host.mountAction(function (node) {
+          s.node = node;
+          s.rendered = false;
+          renderV5Buttons(host, node);
+        });
+      });
+  }
   /** Give the action control back to the host. */
   function releaseAction(host) {
     var s = store(host);

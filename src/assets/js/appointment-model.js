@@ -705,6 +705,7 @@ const initNewAppointmentDialog = () => {
             if (!skip_time_update) {
                 this.appointment_formdata.appointment_booked_time = '';
                 this.appointment_formdata.appointment_booked_end_time = '';
+                this.appointment_time_slot = [];
             }
 
             postData = wp.hooks.applyFilters('bookingpress_get_front_timing_set_additional_appointment_xhr_data', postData, vm);

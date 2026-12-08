@@ -638,7 +638,8 @@ class Assets {
 	 *
 	 * @return void
 	 */
-	private static function maybe_enqueue_paypal_sdk() {
+
+	 private static function maybe_enqueue_paypal_sdk() {
 		$helper = self::get_legacy_helper();
 		if ( ! $helper || ! method_exists( $helper, 'bookingpress_get_settings' ) ) {
 			return;
@@ -659,29 +660,28 @@ class Assets {
 			return;
 		}
 
-		// NOT the raw `payment_default_currency` setting. The SDK currency must
-		// match the currency the ORDER is created in, and on Complete Payment
-		// that is the currency the booking was priced in, not today's setting —
-		// PayPal rejects the capture when they disagree ("Expected currency from
-		// order api call to be TWD, got USD"). resolve_currency() answers the
-		// site setting here and lets the paying context override it.
-		$currency_name = \BookingPress\Vue3\Services\PaymentService::resolve_currency(
-			array( 'purpose' => 'paypal_sdk' )
-		);
-		$currency_code = method_exists( $helper, 'bookingpress_get_currency_code' )
-			? (string) $helper->bookingpress_get_currency_code( $currency_name )
-			: ( '' !== $currency_name ? $currency_name : 'USD' );
-		if ( '' === $currency_code ) {
-			$currency_code = 'USD';
+		$gateway = new \BookingPress\Vue3\Payments\Gateways\PayPalGateway();
+		$use_v6  = $gateway->is_v6_supported();
+
+		if ( $use_v6 ) {
+			$paypal_env = (string) $helper->bookingpress_get_settings( 'paypal_payment_mode', 'payment_setting' );
+			$sdk_url    = ( 'sandbox' === strtolower( $paypal_env ) ) ? 'https://www.sandbox.paypal.com/web-sdk/v6/core' : 'https://www.paypal.com/web-sdk/v6/core';
+		} else {
+			$currency_name = \BookingPress\Vue3\Services\PaymentService::resolve_currency(
+				array( 'purpose' => 'paypal_sdk' )
+			);
+			$currency_code = method_exists( $helper, 'bookingpress_get_currency_code' ) ? (string) $helper->bookingpress_get_currency_code( $currency_name ) : ( '' !== $currency_name ? $currency_name : 'USD' );
+			if ( '' === $currency_code ) {
+				$currency_code = 'USD';
+			}
+
+			$sdk_url = 'https://www.paypal.com/sdk/js?client-id=' . rawurlencode( $client_id ) . '&currency=' . rawurlencode( $currency_code ). '&disable-funding=credit,card';
 		}
 
-		// Same handle as the legacy enqueue — when the legacy
-		// `bookingpress_is_front_page()` gate DID fire earlier in the request,
-		// this is a no-op instead of a double-load.
 		if ( ! wp_script_is( 'bookingpress-paypal-script', 'enqueued' ) && ! wp_script_is( 'bookingpress-paypal-script', 'registered' ) ) {
 			wp_enqueue_script(
 				'bookingpress-paypal-script',
-				'https://www.paypal.com/sdk/js?client-id=' . rawurlencode( $client_id ) . '&currency=' . rawurlencode( $currency_code ) . '&disable-funding=credit,card',
+				$sdk_url,
 				array(),
 				null,
 				true

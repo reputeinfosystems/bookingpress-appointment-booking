@@ -352,18 +352,27 @@ class BookingForm extends Base {
 			return;
 		}
 
-		$currency_name = (string) $helper->bookingpress_get_settings( 'payment_default_currency', 'payment_setting' );
-		$currency_code = method_exists( $helper, 'bookingpress_get_currency_code' )
-			? (string) $helper->bookingpress_get_currency_code( $currency_name )
-			: ( '' !== $currency_name ? $currency_name : 'USD' );
-		if ( '' === $currency_code ) {
-			$currency_code = 'USD';
+		$gateway = new \BookingPress\Vue3\Payments\Gateways\PayPalGateway();
+		$use_v6  = $gateway->is_v6_supported();
+
+		if ( $use_v6 ) {
+			$paypal_env = (string) $helper->bookingpress_get_settings( 'paypal_payment_mode', 'payment_setting' );
+			$sdk_url    = ( 'sandbox' === strtolower( $paypal_env ) ) ? 'https://www.sandbox.paypal.com/web-sdk/v6/core' : 'https://www.paypal.com/web-sdk/v6/core';
+		} else {
+			$currency_name = (string) $helper->bookingpress_get_settings( 'payment_default_currency', 'payment_setting' );
+			$currency_code = method_exists( $helper, 'bookingpress_get_currency_code' )
+				? (string) $helper->bookingpress_get_currency_code( $currency_name )
+				: ( '' !== $currency_name ? $currency_name : 'USD' );
+			if ( '' === $currency_code ) {
+				$currency_code = 'USD';
+			}
+			$sdk_url = 'https://www.paypal.com/sdk/js?client-id=' . rawurlencode( $client_id ) . '&currency=' . rawurlencode( $currency_code ). '&disable-funding=credit,card';
 		}
 
 		if ( ! wp_script_is( 'bookingpress-paypal-script', 'enqueued' ) && ! wp_script_is( 'bookingpress-paypal-script', 'registered' ) ) {
 			wp_enqueue_script(
 				'bookingpress-paypal-script',
-				'https://www.paypal.com/sdk/js?client-id=' . rawurlencode( $client_id ) . '&currency=' . rawurlencode( $currency_code ) . '&disable-funding=credit,card',
+				$sdk_url,
 				array(),
 				null,
 				true

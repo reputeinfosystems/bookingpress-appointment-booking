@@ -168,7 +168,8 @@ class PayPalGateway implements PaymentGatewayInterface {
 	public function get_descriptor( $context_id ) {
 		$customize = new CustomizeRepository();
 		$label     = $customize->get( 'paypal_text', CustomizeRepository::GROUP_BOOKING_FORM, 0 );
-
+		$use_v6    = $this->is_v6_supported();
+		
 		return array(
 			'id'     => $this->get_id(),
 			'label'  => $label ? $label : __( 'PayPal', 'bookingpress-appointment-booking' ),
@@ -176,9 +177,11 @@ class PayPalGateway implements PaymentGatewayInterface {
 			'mode'   => $this->method_type(),
 			'client' => array(
 				// Public. The secret never leaves the server.
-				'client_id' => $this->setting( 'paypal_client_id' ),
-				'mode'      => $this->method_type(),
-				'sandbox'   => $this->is_sandbox(),
+				'client_id'    => $this->setting( 'paypal_client_id' ),
+				'client_token' => $use_v6 ? $this->generate_client_token() : '',
+				'sdk_version'  => $use_v6 ? 'v6' : 'v5',
+				'mode'         => $this->method_type(),
+				'sandbox'      => $this->is_sandbox(),
 			),
 			'assets' => array(),
 		);
@@ -462,6 +465,12 @@ class PayPalGateway implements PaymentGatewayInterface {
 		}
 
 		$status = isset( $order['status'] ) ? (string) $order['status'] : '';
+
+		if ( 'APPROVED' === $status ) {
+			$order  = $this->capture_order( $order_id );
+			$status = isset( $order['status'] ) ? (string) $order['status'] : '';
+		}
+
 		if ( 'COMPLETED' !== $status ) {
 			throw new \RuntimeException(
 				sprintf(
@@ -477,8 +486,21 @@ class PayPalGateway implements PaymentGatewayInterface {
 		$transaction_id = isset( $capture['id'] ) ? (string) $capture['id'] : '';
 		$capture_status = isset( $capture['status'] ) ? (string) $capture['status'] : '';
 
-		$paid_value    = isset( $unit['amount']['value'] ) ? (float) $unit['amount']['value'] : 0.0;
-		$paid_currency = isset( $unit['amount']['currency_code'] ) ? (string) $unit['amount']['currency_code'] : $request->get_amount()->get_currency();
+		/* $paid_value    = isset( $unit['amount']['value'] ) ? (float) $unit['amount']['value'] : 0.0;
+		$paid_currency = isset( $unit['amount']['currency_code'] ) ? (string) $unit['amount']['currency_code'] : $request->get_amount()->get_currency(); */
+
+		$capture_amount = isset( $capture['amount'] ) && is_array( $capture['amount'] ) ? $capture['amount'] : array();
+		$unit_amount    = isset( $unit['amount'] ) && is_array( $unit['amount'] ) ? $unit['amount'] : array();
+
+		error_log("capture " . print_r($capture, true));
+
+		if ( isset( $capture_amount['value'] ) ) {
+			$paid_value    = (float) $capture_amount['value'];
+			$paid_currency = isset( $capture_amount['currency_code'] ) ? (string) $capture_amount['currency_code'] : $request->get_amount()->get_currency();
+		} else {
+			$paid_value    = isset( $unit_amount['value'] ) ? (float) $unit_amount['value'] : 0.0;
+			$paid_currency = isset( $unit_amount['currency_code'] ) ? (string) $unit_amount['currency_code'] : $request->get_amount()->get_currency();
+		}
 
 		return new PaymentResult(
 			array(
@@ -667,7 +689,7 @@ class PayPalGateway implements PaymentGatewayInterface {
 	 *
 	 * @return string
 	 */
-	private function order_id_from_payload( array $client_payload ) {
+	/* private function order_id_from_payload( array $client_payload ) {
 		$res = isset( $client_payload['bookingpress_payment_res'] ) ? $client_payload['bookingpress_payment_res'] : null;
 
 		if ( null === $res && isset( $client_payload['paypal_order_id'] ) ) {
@@ -683,6 +705,29 @@ class PayPalGateway implements PaymentGatewayInterface {
 		}
 
 		return isset( $res['id'] ) ? (string) $res['id'] : '';
+	} */
+
+	private function order_id_from_payload( array $client_payload ) {
+		$res = isset( $client_payload['bookingpress_payment_res'] ) ? $client_payload['bookingpress_payment_res'] : null;
+
+		if ( is_string( $res ) ) {
+			$res = json_decode( stripslashes_deep( $res ), true );
+		}
+
+		if ( is_array( $res ) ) {
+			if ( ! empty( $res['id'] ) ) {
+				return (string) $res['id'];
+			}
+			if ( ! empty( $res['orderId'] ) ) {
+				return (string) $res['orderId'];
+			}
+		}
+
+		if ( ! empty( $client_payload['paypal_order_id'] ) ) {
+			return (string) $client_payload['paypal_order_id'];
+		}
+
+		return '';
 	}
 
 	/**
@@ -732,6 +777,43 @@ class PayPalGateway implements PaymentGatewayInterface {
 		return $body;
 	}
 
+	private function capture_order( $order_id ) {
+		$order_id      = (string) $order_id;
+		$client_id     = $this->setting( 'paypal_client_id' );
+		$client_secret = $this->setting( 'paypal_client_secret' );
+		if ( '' === $client_id || '' === $client_secret ) {
+			throw new \RuntimeException( __( 'PayPal credentials are not configured.', 'bookingpress-appointment-booking' ) );
+		}
+
+		$access_token = $this->oauth_token( $client_id, $client_secret );
+
+		$response = wp_remote_post(
+			$this->api_base() . '/v2/checkout/orders/' . rawurlencode( $order_id ) . '/capture',
+			array(
+				'headers' => array(
+					'Content-Type'  => 'application/json',
+					'Authorization' => 'Bearer ' . $access_token,
+				),
+				'body'    => '{}',
+				'timeout' => 30,
+			)
+		);
+
+		if ( is_wp_error( $response ) ) {
+			throw new \RuntimeException( $response->get_error_message() );
+		}
+
+		$raw  = wp_remote_retrieve_body( $response );
+		$body = json_decode( $raw, true );
+
+		if ( ! is_array( $body ) || empty( $body['id'] ) ) {
+			throw new \RuntimeException( $this->describe_order_failure( $body, $raw, (int) wp_remote_retrieve_response_code( $response ) ) );
+		}
+
+		$this->order_memo[ $order_id ] = $body;
+		return $body;
+	}
+
 	/**
 	 * @param string $client_id
 	 * @param string $client_secret
@@ -768,6 +850,75 @@ class PayPalGateway implements PaymentGatewayInterface {
 		}
 
 		return (string) $auth['access_token'];
+	}
+
+	private function generate_client_token() {
+		$client_id     = $this->setting( 'paypal_client_id' );
+		$client_secret = $this->setting( 'paypal_client_secret' );
+		if ( '' === $client_id || '' === $client_secret ) {
+			return '';
+		}
+
+		$response = wp_remote_post(
+			$this->api_base() . '/v1/oauth2/token',
+			array(
+				'headers' => array(
+					'Authorization' => 'Basic ' . base64_encode( $client_id . ':' . $client_secret ),
+					'Content-Type'  => 'application/x-www-form-urlencoded',
+				),
+				'body'    => array(
+					'grant_type'    => 'client_credentials',
+					'response_type' => 'client_token',
+				),
+				'timeout' => 30,
+			)
+		);
+
+		if ( is_wp_error( $response ) ) {
+			return '';
+		}
+
+		$data = json_decode( wp_remote_retrieve_body( $response ), true );
+		return isset( $data['access_token'] ) ? (string) $data['access_token'] : '';
+	}
+
+	private static $v6_support_memo = array();
+
+	public function is_v6_supported() {
+		$client_id     = $this->setting( 'paypal_client_id' );
+		$client_secret = $this->setting( 'paypal_client_secret' );
+		if ( '' === $client_id || '' === $client_secret || 'popup' !== $this->method_type() ) {
+			return false;
+		}
+
+		$memo_key = $client_id . '|' . $this->api_base();
+		if ( isset( self::$v6_support_memo[ $memo_key ] ) ) {
+			return self::$v6_support_memo[ $memo_key ];
+		}
+
+		$token = $this->generate_client_token();
+		if ( '' === $token ) {
+			self::$v6_support_memo[ $memo_key ] = false;
+			return false;
+		}
+
+		$response = wp_remote_post(
+			$this->api_base() . '/v2/payments/find-eligible-methods',
+			array(
+				'headers' => array(
+					'Content-Type'  => 'application/json',
+					'Authorization' => 'Bearer ' . $token,
+				),
+				'body'    => '{}',
+				'timeout' => 15,
+			)
+		);
+
+		$code      = is_wp_error( $response ) ? 0 : (int) wp_remote_retrieve_response_code( $response );
+		$supported = ( $code >= 200 && $code < 300 );
+
+		self::$v6_support_memo[ $memo_key ] = $supported;
+		return $supported;
 	}
 
 	/**

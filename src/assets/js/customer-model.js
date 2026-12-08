@@ -44,6 +44,7 @@ const initNewCustomerDialog = () => {
                     customer_phone_country: moduleData.customer_phone_country,
                     phone: '',
                     username: '',
+                    note: '',
                     wordpress_user_id: 0,
                     bpa_customer_field: moduleData?.customer?.bpa_customer_field || {},
                 },

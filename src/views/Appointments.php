@@ -1124,6 +1124,7 @@
                 </div>
             </div>
         </bp-ui-dialog>
+        <?php do_action( 'bookingpress_pro_appointment_view_components' ); ?>
         <!-- Share Appointment URL Dialog -->
     </div>
 </div>
